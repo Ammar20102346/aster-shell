@@ -1,0 +1,335 @@
+{
+  "suite": "hyprland-states",
+  "started_at": "2026-12-26T08:57:03Z",
+  "lifecycle": {
+    "checks": {
+      "initial_layers": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "duplicate_rc": 6,
+      "duplicate_log_tail": "2026-12-26T08:57:06.310161Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_states/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf\n2026-12-26T08:57:06.340893Z  INFO shell.ui: compositor adapter ready compositor=Hyprland version=0.57.2 topology=FullscreenOverlay layer_blur=AlphaCutoff config_language=lua\n2026-12-26T08:57:06.342947Z ERROR ipc: failed to bind shell IPC socket error=another aster-shell instance is already listening on /tmp/csa/run/aster/shell.sock\n",
+      "layers_after_duplicate": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "original_shell_alive": true,
+      "graceful": {
+        "rc": 0,
+        "socket_removed": true,
+        "layers_gone": true,
+        "layers": {
+          "WAYLAND-1": []
+        }
+      },
+      "restart_after_graceful": {
+        "ready": true,
+        "panel": "none",
+        "revision": 1,
+        "layers": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        }
+      },
+      "crash_sigkill": {
+        "pid": 1029880,
+        "layers_gone": true,
+        "stale_socket_left": true,
+        "layers": {
+          "WAYLAND-1": []
+        }
+      },
+      "restart_after_crash": {
+        "ready": true,
+        "layers": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        },
+        "socket_exists": true,
+        "socket_mode": "0o600",
+        "stale_socket_was_present": true
+      },
+      "log_after_crash_restart_tail": "ening socket=/tmp/csa/run/aster/shell.sock protocol=1\n2026-12-26T08:57:07.224657Z  INFO compositor.hyprland: compositor event stream connected reconnected=false\n2026-12-26T08:57:07.265654Z  INFO controller: compositor health changed state=Available\n2026-12-26T08:57:07.267247Z  INFO shell.ui: aster-shell ready revision=1\n2026-12-26T08:57:07.308558Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some(\"WAYLAND-1\") topology=FullscreenOverlay\n"
+    }
+  },
+  "compositor_reload": {
+    "checks": {
+      "hyprctl_reload_rc": 0,
+      "hyprctl_reload_out": "ok",
+      "healthy_after_reload": true,
+      "layers_after_reload": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "launcher_open_after_reload": "launcher"
+    }
+  },
+  "compositor_restart": {
+    "checks": {
+      "shell_pid_before": 1030048,
+      "shell_exit_after_compositor_loss": 1,
+      "shell_still_alive_after_5s": false,
+      "socket_left_after_loss": true,
+      "log_tail": ":57:07.202778Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_states/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf\n2026-12-26T08:57:07.218138Z  INFO shell.ui: compositor adapter ready compositor=Hyprland version=0.57.2 topology=FullscreenOverlay layer_blur=AlphaCutoff config_language=lua\n2026-12-26T08:57:07.220056Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1\n2026-12-26T08:57:07.224657Z  INFO compositor.hyprland: compositor event stream connected reconnected=false\n2026-12-26T08:57:07.265654Z  INFO controller: compositor health changed state=Available\n2026-12-26T08:57:07.267247Z  INFO shell.ui: aster-shell ready revision=1\n2026-12-26T08:57:07.308558Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some(\"WAYLAND-1\") topology=FullscreenOverlay\n2026-12-26T08:57:08.489052Z  WARN compositor.hyprland: compositor event stream disconnected; retrying error=compositor transport error: event socket closed backoff_ms=250\n2026-12-26T08:57:08.489121Z  INFO controller: compositor health changed state=Degraded\nGdk-Message: 11:57:08.504: Error flushing display: Broken pipe\n",
+      "host_follow_mouse_still_expected": true,
+      "new_compositor_sig_differs": true,
+      "restart_recovered": true,
+      "state_after_restart": {
+        "compositor": "hyprland",
+        "panel": "none",
+        "outputs": 1,
+        "windows": 0,
+        "config_revision": 1
+      },
+      "layers_after_restart": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      }
+    }
+  },
+  "startup_failures": {
+    "checks": {
+      "bad_hyprland_signature": {
+        "rc": 3,
+        "log_tail": "2026-12-26T08:57:10.052108Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_states/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf\n2026-12-26T08:57:10.241744Z ERROR shell.ui: compositor adapter unavailable compositor=Hyprland error=compositor IPC is not available: Hyprland IPC sockets not found for signature `deadbeefdeadbeef` (checked /tmp/csa/run/hypr/deadbeefdeadbeef, /tmp/hypr/deadbeefdeadbeef)\n",
+        "socket_created": false
+      },
+      "no_compositor_env": {
+        "rc": 3,
+        "log_tail": "2026-12-26T08:57:10.340133Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_states/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf\n2026-12-26T08:57:10.376186Z ERROR shell.ui: no supported compositor detected (set HYPRLAND_INSTANCE_SIGNATURE or NIRI_SOCKET, or pass --compositor)\n",
+        "socket_created": false
+      },
+      "bad_niri_binary_no_socket": {
+        "rc": 3,
+        "log_tail": "2026-12-26T08:57:10.452207Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_states/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf\n2026-12-26T08:57:10.474892Z ERROR shell.ui: compositor adapter unavailable compositor=Niri error=compositor IPC is not available: cannot run `/nonexistent/niri --version`: No such file or directory (os error 2)\n",
+        "socket_created": false
+      }
+    }
+  },
+  "empty_state": {
+    "checks": {
+      "ready": true,
+      "desktop_entry_count": 0,
+      "launcher_source": {
+        "code": "launcher_source_empty",
+        "reason": "no .desktop entries found in XDG application directories",
+        "since_ms": 1798275430736,
+        "state": "unavailable"
+      },
+      "open_result": {
+        "launcher": {
+          "count": 0,
+          "query": "",
+          "selected": 0
+        },
+        "output": "WAYLAND-1",
+        "panel": "launcher"
+      },
+      "launcher_state": {
+        "panel": "launcher",
+        "query": "",
+        "items": 0,
+        "notice": null,
+        "layers": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        }
+      },
+      "cli_search": {
+        "rc": 0,
+        "stdout": "{\n  \"count\": 0,\n  \"items\": [],\n  \"query\": \"aster\",\n  \"source\": {\n    \"code\": \"launcher_source_empty\",\n    \"reason\": \"no .desktop entries found in XDG application directories\",\n    \"since_ms\": 1798275430736,\n    \"state\": \"unavailable\"\n  }\n}",
+        "stderr": ""
+      },
+      "doctor": {
+        "rc": 0,
+        "ok": true,
+        "checks": {
+          "audio": "ok",
+          "compositor": "ok",
+          "config": "ok",
+          "launcher_source": "warn",
+          "shell_ipc": "ok"
+        }
+      }
+    }
+  },
+  "overloaded": {
+    "checks": {
+      "fixture_count": 600,
+      "startup_ms_ipc": 143.0,
+      "startup_ms_layer": 342.2,
+      "process_rc_if_exited": null,
+      "ready": true,
+      "desktop_entry_count": 600,
+      "launcher_source": {
+        "last_success_ms": 1798275433026,
+        "since_ms": 1798275433026,
+        "state": "available"
+      },
+      "ipc_search_empty_count": 600,
+      "ipc_search_specific": [
+        "Aster Audit App 599"
+      ],
+      "memory_ready": {
+        "VmRSS": "254528 kB",
+        "Threads": "11",
+        "fds": 49,
+        "Pss": "77428 kB",
+        "Private_Clean": "12780 kB",
+        "Private_Dirty": "49444 kB"
+      },
+      "open_result": {
+        "panel": "launcher",
+        "output": "WAYLAND-1"
+      },
+      "layers_open": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "state_when_open": {
+        "items_total": 600,
+        "max_shown": 7
+      },
+      "down9_selected": 9,
+      "down9_selected_name": "Aster Audit App 009",
+      "config_set_hidden_rc": 0,
+      "config_set_hidden_output": "{\n  \"degraded\": false,\n  \"diagnostics\": [],\n  \"key\": \"launcher.hiddenApps\",\n  \"ok\": true,\n  \"revision\": 2\n}",
+      "hidden_apps_visible_in_shell": true,
+      "filtered_590s_count": 0,
+      "filtered_599_count": 0,
+      "filtered_589_count": 1,
+      "favourite_expected_id": "aster-overload-589.desktop",
+      "config_set_favourite_rc": 0,
+      "favourite_visible_in_shell": true,
+      "favourite_first": [
+        "Aster Audit App 589",
+        "Aster Audit App 000",
+        "Aster Audit App 001"
+      ],
+      "favourite_flags": [
+        true,
+        false,
+        false
+      ],
+      "memory_after_ui": {
+        "VmRSS": "298584 kB",
+        "Threads": "11",
+        "fds": 49,
+        "Pss": "107155 kB",
+        "Private_Clean": "15884 kB",
+        "Private_Dirty": "76064 kB"
+      }
+    },
+    "startup_timing": {
+      "entries": 600,
+      "ipc_ready_ms": 143.0,
+      "first_layer_ms": 342.2,
+      "loading_indicator": "none implemented (synchronous discovery before GTK/UI startup)"
+    }
+  },
+  "audio_unavailable": {
+    "checks": {
+      "unavailable_state": {
+        "health": {
+          "code": "pulse_connect_failed",
+          "reason": "PulseAudio/PipeWire connection failed: PAErr(-1)",
+          "since_ms": 1798275436464,
+          "state": "unavailable"
+        },
+        "muted": false,
+        "sink": null,
+        "volume": 0.0
+      },
+      "cli_set_rejected": {
+        "rc": 3,
+        "stdout": "",
+        "stderr": "{\n  \"error\": {\n    \"code\": \"service_unavailable\",\n    \"message\": \"audio service is unavailable: PulseAudio/PipeWire connection failed: PAErr(-1)\"\n  },\n  \"ok\": false\n}"
+      },
+      "cli_toggle_mute_rejected": {
+        "rc": 3,
+        "stdout": "",
+        "stderr": "{\n  \"error\": {\n    \"code\": \"service_unavailable\",\n    \"message\": \"audio service is unavailable: PulseAudio/PipeWire connection failed: PAErr(-1)\"\n  },\n  \"ok\": false\n}"
+      },
+      "ipc_audio_get": {
+        "v": 1,
+        "id": 1,
+        "ok": true,
+        "result": {
+          "health": {
+            "code": "pulse_connect_failed",
+            "reason": "PulseAudio/PipeWire connection failed: PAErr(-1)",
+            "since_ms": 1798275436464,
+            "state": "unavailable"
+          },
+          "muted": false,
+          "sink": null,
+          "volume": 0.0
+        }
+      },
+      "osd_visible": false,
+      "state_after_host_volume_change": {
+        "health": "unavailable",
+        "osd_visible": false,
+        "shell_alive": true
+      },
+      "doctor": {
+        "rc": 0,
+        "ok": true,
+        "checks": {
+          "audio": "warn",
+          "compositor": "ok",
+          "config": "ok",
+          "launcher_source": "ok",
+          "shell_ipc": "ok"
+        }
+      },
+      "log_warnings": [
+        "2026-12-26T08:57:16.464763Z  WARN service.audio: audio service unavailable code=\"pulse_connect_failed\" error=PulseAudio/PipeWire connection failed: PAErr(-1)"
+      ],
+      "recovered": true,
+      "recovered_audio": {
+        "health": {
+          "last_success_ms": 1798275437771,
+          "since_ms": 1798275437738,
+          "state": "available"
+        },
+        "volume": 0.0,
+        "muted": false
+      },
+      "log_recovery_errors": []
+    }
+  },
+  "final": {
+    "doctor": {
+      "rc": 0,
+      "ok": true,
+      "checks": {
+        "audio": "ok",
+        "compositor": "ok",
+        "config": "ok",
+        "launcher_source": "ok",
+        "shell_ipc": "ok"
+      }
+    },
+    "memory_running": {
+      "VmRSS": "257712 kB",
+      "Threads": "11",
+      "fds": 49,
+      "Pss": "72847 kB",
+      "Private_Clean": "13600 kB",
+      "Private_Dirty": "44184 kB"
+    }
+  },
+  "logs": {
+    "panic_files": []
+  },
+  "finished_at": "2026-12-26T08:57:18Z"
+}

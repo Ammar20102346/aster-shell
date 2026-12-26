@@ -1,0 +1,105 @@
+{
+  "suite": "hyprland-live-scaling",
+  "started_at": "2026-12-26T08:38:00Z",
+  "initial": {
+    "monitor": [
+      {
+        "name": "WAYLAND-1",
+        "width": 1233,
+        "height": 1416,
+        "scale": 1
+      }
+    ],
+    "output": {
+      "description": "WAYLAND-1",
+      "focused": true,
+      "id": "WAYLAND-1",
+      "name": "WAYLAND-1",
+      "rect": {
+        "height": 1416,
+        "width": 1233,
+        "x": 0,
+        "y": 0
+      },
+      "refresh_mhz": 60000,
+      "scale": 1.0,
+      "transform": "normal"
+    },
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "scale_1_5": {
+    "eval_rc": 0,
+    "eval_out": "ok",
+    "monitor": [
+      {
+        "name": "WAYLAND-1",
+        "width": 1233,
+        "height": 1416,
+        "scale": 1.5
+      }
+    ],
+    "shell_scale": null,
+    "shell_rect": null,
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "scale_1_0": {
+    "eval_rc": 0,
+    "eval_out": "ok",
+    "monitor": [
+      {
+        "name": "WAYLAND-1",
+        "width": 1233,
+        "height": 1416,
+        "scale": 1
+      }
+    ],
+    "shell_scale": 1.0,
+    "shell_rect": {
+      "height": 1416,
+      "width": 1233,
+      "x": 0,
+      "y": 0
+    },
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "scale_1_0_after_launcher": {
+    "panel": "launcher",
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    },
+    "open_result": {
+      "launcher": {
+        "count": 3,
+        "query": "",
+        "selected": 0
+      },
+      "output": "WAYLAND-1",
+      "panel": "launcher"
+    }
+  },
+  "log_problems": [],
+  "log_tail": [
+    "2026-12-26T08:38:00.451858Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_scale_live/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf",
+    "2026-12-26T08:38:00.458533Z  INFO shell.ui: compositor adapter ready compositor=Hyprland version=0.57.2 topology=FullscreenOverlay layer_blur=AlphaCutoff config_language=lua",
+    "2026-12-26T08:38:00.458865Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1",
+    "2026-12-26T08:38:00.459163Z  INFO compositor.hyprland: compositor event stream connected reconnected=false",
+    "2026-12-26T08:38:00.469542Z  INFO shell.ui: aster-shell ready revision=1",
+    "2026-12-26T08:38:00.469598Z  INFO controller: compositor health changed state=Available",
+    "2026-12-26T08:38:00.469696Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some(\"WAYLAND-1\") topology=FullscreenOverlay"
+  ],
+  "finished_at": "2026-12-26T08:38:07Z"
+}

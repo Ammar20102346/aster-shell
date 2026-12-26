@@ -1,0 +1,764 @@
+{
+  "suite": "hyprland-core",
+  "started_at": "2026-12-26T08:34:52Z",
+  "environment": {
+    "host_kernel": "7.3.9-arch1-1",
+    "hyprland_version": "0.57.2",
+    "nested_output": {
+      "name": "WAYLAND-1",
+      "width": 1233,
+      "height": 1416,
+      "scale": 1
+    },
+    "host_sink_initial": "Volume: 0.00",
+    "hyprland_sig": "11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947_1798274092_2045097296",
+    "desktop_entry_count": 3
+  },
+  "baseline": {
+    "state": {
+      "compositor": "hyprland",
+      "compositor_version": "0.57.2",
+      "panel": "none",
+      "focused_window": null,
+      "desktop_entry_count": 3
+    },
+    "outputs": [
+      [
+        "WAYLAND-1",
+        {
+          "height": 1416,
+          "width": 1233,
+          "x": 0,
+          "y": 0
+        },
+        1.0
+      ]
+    ],
+    "capabilities": {
+      "config_language": "lua",
+      "cursor_position": {
+        "support": "native"
+      },
+      "global_shortcuts": {
+        "type": "compositor_bindings"
+      },
+      "idle_notify": {
+        "note": "logind/idle daemon integration arrives in a later slice",
+        "support": "partial"
+      },
+      "keyboard_layout_switch": {
+        "support": "native"
+      },
+      "kind": "hyprland",
+      "layer_blur": {
+        "type": "alpha_cutoff"
+      },
+      "modal_focus": "exclusive_layer",
+      "screen_capture": {
+        "type": "compositor_protocol"
+      },
+      "session_lock_restore": {
+        "support": "native"
+      },
+      "special_workspaces": {
+        "support": "native"
+      },
+      "surface_topology": "fullscreen_overlay",
+      "version": "0.57.2",
+      "window_groups": {
+        "support": "native"
+      },
+      "window_preview": {
+        "note": "toplevel preview export not implemented in this slice; bar shows icon/title",
+        "support": "partial"
+      },
+      "window_rules": {
+        "support": "native"
+      },
+      "workspace_model": "per_output"
+    },
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    },
+    "audio": {
+      "health": {
+        "last_success_ms": 1798274092792,
+        "since_ms": 1798274092760,
+        "state": "available"
+      },
+      "muted": false,
+      "sink": {
+        "description": "Built-in Audio Analog Stereo",
+        "name": "alsa_output.pci-0000_00_1f.3.analog-stereo"
+      },
+      "volume": 0.0
+    }
+  },
+  "ipc_protocol": {
+    "checks": {
+      "unsupported_version": {
+        "v": 1,
+        "id": 1,
+        "ok": false,
+        "error": {
+          "code": "unsupported_version",
+          "message": "unsupported protocol version 2; supported: [1]",
+          "details": {
+            "supported": [
+              1
+            ]
+          }
+        }
+      },
+      "missing_version": {
+        "v": 1,
+        "id": 2,
+        "ok": false,
+        "error": {
+          "code": "bad_request",
+          "message": "missing protocol version field `v` (expected 1)"
+        }
+      },
+      "bad_json": {
+        "v": 1,
+        "id": 0,
+        "ok": false,
+        "error": {
+          "code": "bad_request",
+          "message": "invalid JSON request: key must be a string at line 1 column 2"
+        }
+      },
+      "unknown_method": {
+        "v": 1,
+        "id": "x",
+        "ok": false,
+        "error": {
+          "code": "unknown_method",
+          "message": "unknown method: shell.exec"
+        }
+      },
+      "unsupported_panel": {
+        "v": 1,
+        "id": 1,
+        "ok": false,
+        "error": {
+          "code": "unsupported_capability",
+          "message": "panel `dashboard` is not implemented in this slice",
+          "details": {
+            "implemented": [
+              "launcher"
+            ],
+            "panel": "dashboard"
+          }
+        }
+      },
+      "invalid_audio_param": {
+        "v": 1,
+        "id": 1,
+        "ok": false,
+        "error": {
+          "code": "invalid_params",
+          "message": "`volume` must be a number"
+        }
+      },
+      "out_of_range_volume": {
+        "v": 1,
+        "id": 1,
+        "ok": false,
+        "error": {
+          "code": "invalid_params",
+          "message": "volume must be between 0.0 and 1 (got 9)"
+        }
+      },
+      "unknown_output": {
+        "v": 1,
+        "id": 1,
+        "ok": false,
+        "error": {
+          "code": "not_found",
+          "message": "unknown output `NOPE-9`"
+        }
+      },
+      "oversized": {
+        "response": {
+          "v": 1,
+          "id": 0,
+          "ok": false,
+          "error": {
+            "code": "bad_request",
+            "message": "request line exceeds 1048576 bytes"
+          }
+        }
+      },
+      "socket_mode": "0o600",
+      "socket_dir_mode": "0o700",
+      "socket_uid": 1000
+    }
+  },
+  "launcher_ui": {
+    "checks": {
+      "open_result": {
+        "launcher": {
+          "count": 3,
+          "query": "",
+          "selected": 0
+        },
+        "output": "WAYLAND-1",
+        "panel": "launcher"
+      },
+      "opened_panel": "launcher",
+      "opened_output": "WAYLAND-1",
+      "layers_open": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "typed_query": "aster",
+      "typed_items": [
+        "Aster Beta",
+        "Aster Alpha",
+        "Aster Broken"
+      ],
+      "initial_selected": 0,
+      "after_down_selected": 1,
+      "after_down_item": "Aster Alpha",
+      "enter_launched_alpha": true,
+      "marker_content": "alpha",
+      "panel_after_enter": "none",
+      "query_after_enter": "",
+      "layers_after_enter": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "no_results_count": 0,
+      "escape_closed": true,
+      "reopen_query_reset": "",
+      "reopen_items_count": 3,
+      "broken_items": [
+        "Aster Broken"
+      ],
+      "failed_launch_panel": "launcher",
+      "failed_launch_notice": "Failed to launch Aster Broken: cannot launch `/nonexistent/aster-audit-missing-binary`: No such file or directory (os error 2)",
+      "escape_after_notice": true,
+      "notice_cleared_on_reopen": null,
+      "query_cleared_on_reopen": "",
+      "vim_tab_selected": 1,
+      "toggle_20_expected_alternation": true,
+      "layers_after_20_toggles": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "shell_toggle_result": {
+        "launcher": {
+          "count": 3,
+          "query": "",
+          "selected": 0
+        },
+        "output": "WAYLAND-1",
+        "panel": "launcher"
+      },
+      "shell_isopen_open": {
+        "drawer": "launcher",
+        "open": true,
+        "panel": "launcher"
+      },
+      "layers_after_toggle_tests": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      }
+    }
+  },
+  "window_workspace": {
+    "checks": {
+      "focused": {
+        "title": "Aster Audit Window",
+        "app_id": "zenity",
+        "workspace": "1"
+      },
+      "focused_window": "0x55778a1c4020",
+      "windows": [
+        {
+          "app_id": "zenity",
+          "floating": true,
+          "focused": true,
+          "fullscreen": false,
+          "id": "0x55778a1c4020",
+          "output": "WAYLAND-1",
+          "title": "Aster Audit Window",
+          "workspace": "1"
+        }
+      ],
+      "workspaces_before": [
+        {
+          "active": true,
+          "focused": true,
+          "id": "1",
+          "index": 1,
+          "name": "1",
+          "occupied": true,
+          "output": "WAYLAND-1",
+          "special": false,
+          "urgent": false
+        }
+      ],
+      "workspace2_active": true,
+      "workspaces_after_ws2": [
+        {
+          "active": false,
+          "focused": false,
+          "id": "1",
+          "index": 1,
+          "name": "1",
+          "occupied": true,
+          "output": "WAYLAND-1",
+          "special": false,
+          "urgent": false
+        },
+        {
+          "active": true,
+          "focused": true,
+          "id": "2",
+          "index": 2,
+          "name": "2",
+          "occupied": false,
+          "output": "WAYLAND-1",
+          "special": false,
+          "urgent": false
+        }
+      ],
+      "closed_clean": true,
+      "layers_after_close": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      }
+    }
+  },
+  "audio": {
+    "checks": {
+      "initial_host": "Volume: 0.00",
+      "initial_state": {
+        "health": {
+          "last_success_ms": 1798274092792,
+          "since_ms": 1798274092760,
+          "state": "available"
+        },
+        "muted": false,
+        "sink": {
+          "description": "Built-in Audio Analog Stereo",
+          "name": "alsa_output.pci-0000_00_1f.3.analog-stereo"
+        },
+        "volume": 0.0
+      },
+      "osd_latency_ms": 80.8,
+      "osd_visible": true,
+      "osd_seq": 1,
+      "volume_after_wpctl": 0.3699951171875,
+      "osd_hidden_ms_after_detect": 1006.8,
+      "osd_hidden": true,
+      "cli_set_0_42": {
+        "accepted": true,
+        "max_volume": 1.0,
+        "requested": 0.42
+      },
+      "wpctl_after_cli_set": "Volume: 0.42",
+      "state_after_cli_set": {
+        "volume": 0.4199981689453125,
+        "muted": false
+      },
+      "cli_toggle_mute": {
+        "accepted": true,
+        "requested_muted": true
+      },
+      "muted_after_toggle": {
+        "muted": true,
+        "wpctl": "Volume: 0.42 [MUTED]"
+      },
+      "cli_toggle_mute_back": {
+        "accepted": true,
+        "requested_muted": false
+      },
+      "muted_after_toggle_back": false,
+      "cli_out_of_range": {
+        "rc": 2,
+        "stdout": "",
+        "stderr": "{\n  \"error\": {\n    \"code\": \"invalid_params\",\n    \"message\": \"volume must be between 0.0 and 1 (got 9)\"\n  },\n  \"ok\": false\n}"
+      },
+      "cli_invalid_text": {
+        "rc": 2,
+        "stdout": "",
+        "stderr": "error: invalid value 'loud' for '<VOLUME>': invalid float literal\n\nFor more information, try '--help'."
+      },
+      "after_up_from_0_30": 0.4000091552734375,
+      "after_down": 0.3000030517578125
+    }
+  },
+  "audio_device_change": {
+    "checks": {
+      "original_default_sink": "alsa_output.pci-0000_00_1f.3.analog-stereo",
+      "load_null_sink_rc": 0,
+      "load_null_sink_out": "536870917",
+      "set_default_null_rc": 0,
+      "shell_sees_null_sink": true,
+      "sink_after_switch": "aster_audit_null",
+      "health_after_switch": {
+        "last_success_ms": 1798274108778,
+        "since_ms": 1798274092760,
+        "state": "available"
+      },
+      "wpctl_after_set_on_null": "Volume: 0.55",
+      "restore_default_rc": 0,
+      "shell_sees_original_sink_again": true,
+      "unload_null_sink_rc": 0
+    }
+  },
+  "config": {
+    "checks": {
+      "initial_revision": 3,
+      "valid_reload": {
+        "applied": true,
+        "revision": 4,
+        "degraded": false,
+        "error_count": 0,
+        "hide_delay": 1500,
+        "transparency": {
+          "base": 0.72,
+          "enabled": true,
+          "layers": 0.35
+        }
+      },
+      "malformed_json": {
+        "detected": true,
+        "degraded": true,
+        "error_count": 1,
+        "revision": 4,
+        "revision_unchanged": true,
+        "effective_retained": {
+          "hide_delay": 1500,
+          "show_seconds": true
+        },
+        "file_untouched": true,
+        "diagnostic_codes": [
+          "json_syntax"
+        ],
+        "launcher_still_works": true
+      },
+      "recovery_after_fix": {
+        "recovered": true,
+        "revision": 5,
+        "error_count": 0
+      },
+      "semantic_invalid": {
+        "detected": true,
+        "degraded": true,
+        "error_count": 2,
+        "revision": 5,
+        "revision_unchanged": true,
+        "effective_retained": {
+          "hide_delay": 1200,
+          "max_shown": 7
+        },
+        "diagnostic_paths": [
+          "/osd/hideDelay",
+          "/launcher/maxShown"
+        ],
+        "file_untouched": true
+      },
+      "validate_invalid_rc": 5,
+      "validate_invalid_json": {
+        "config": "/tmp/opencode/audit/h_core/base/config/aster/shell.json",
+        "diagnostics": [
+          {
+            "code": "out_of_range",
+            "message": "`osd.hideDelay` must be >= 0 (got -1)",
+            "path": "/osd/hideDelay",
+            "severity": "error"
+          },
+          {
+            "code": "out_of_range",
+            "message": "`launcher.maxShown` must be between 1 and 50 (got 0)",
+            "path": "/launcher/maxShown",
+            "severity": "error"
+          }
+        ],
+        "valid": false
+      },
+      "config_set_on_invalid_rc": 5,
+      "config_set_on_invalid_preserved": true,
+      "config_set_on_invalid_output": "{\n  \"error\": {\n    \"code\": \"config_invalid\",\n    \"diagnostics\": [\n      {\n        \"code\": \"out_of_range\",\n        \"message\": \"`launcher.maxShown` must be between 1 and 50 (got 0)\",\n        \"path\": \"/launcher/maxShown\",\n        \"severity\": \"error\"\n      }\n    ]\n  },\n  \"ok\": false\n}",
+      "unknown_key_warning": {
+        "seen": true,
+        "diagnostics": [
+          {
+            "code": "unknown_key",
+            "message": "unknown configuration key `xAuditCustom` (ignored, preserved on write)",
+            "path": "/xAuditCustom",
+            "severity": "warning"
+          }
+        ]
+      },
+      "config_set_unknown_preserve_cli": {
+        "degraded": false,
+        "diagnostics": [
+          {
+            "code": "unknown_key",
+            "message": "unknown configuration key `xAuditCustom` (ignored, preserved on write)",
+            "path": "/xAuditCustom",
+            "severity": "warning"
+          }
+        ],
+        "key": "osd.hideDelay",
+        "ok": true,
+        "revision": 2
+      },
+      "unknown_key_preserved": true,
+      "config_set_applied_live": true,
+      "revision_after_set": 6,
+      "set_unknown_key_only": {
+        "rc": 0,
+        "revision_before": 6,
+        "revision_after": 6,
+        "degraded": false,
+        "error_count": 0,
+        "warning_count": 1,
+        "raw_preserved": {
+          "keep": true,
+          "nested": [
+            1,
+            2,
+            3
+          ],
+          "newKey": 42
+        }
+      },
+      "failed_write": {
+        "rc": 1,
+        "output": "{\n  \"error\": {\n    \"code\": \"internal\",\n    \"message\": \"configuration I/O error: Permission denied (os error 13)\"\n  },\n  \"ok\": false\n}",
+        "file_unchanged": true,
+        "effective_unchanged": 1300,
+        "leftover_temps": []
+      },
+      "write_after_perm_restore": {
+        "rc": 0,
+        "output": "{\n  \"degraded\": false,\n  \"diagnostics\": [\n    {\n      \"code\": \"unknown_key\",\n      \"message\": \"unknown configuration key `xAuditCustom` (ignored, preserved on write)\",\n      \"path\": \"/xAuditCustom\",\n      \"severity\": \"warning\"\n    }\n  ],\n  \"key\": \"osd.hideDelay\",\n  \"ok\": true,\n  \"revision\": 2\n}"
+      },
+      "write_after_restore_watcher_applied": true
+    }
+  },
+  "disabled_states": {
+    "checks": {
+      "output_disabled_applied": true,
+      "layers_when_disabled": {
+        "WAYLAND-1": []
+      },
+      "open_when_disabled": {
+        "rc": 3,
+        "stdout": "",
+        "stderr": "{\n  \"error\": {\n    \"code\": \"unsupported_capability\",\n    \"message\": \"output `WAYLAND-1` is disabled in configuration\"\n  },\n  \"ok\": false\n}"
+      },
+      "launcher_disabled_applied": true,
+      "open_when_launcher_disabled": {
+        "rc": 3,
+        "stdout": "",
+        "stderr": "{\n  \"error\": {\n    \"code\": \"unsupported_capability\",\n    \"message\": \"the launcher is disabled in configuration (launcher.enabled=false)\"\n  },\n  \"ok\": false\n}"
+      },
+      "osd_disabled_applied": true,
+      "volume_changed_while_osd_disabled": 0.61,
+      "osd_visible_while_disabled": false,
+      "restored": true,
+      "open_after_restore_panel": "launcher"
+    }
+  },
+  "per_monitor": {
+    "checks": {
+      "valid_overlay": {
+        "applied": true,
+        "show_seconds_effective": true,
+        "terminal_effective": [
+          "foot"
+        ],
+        "per_output": [
+          "WAYLAND-1"
+        ],
+        "diagnostics": [
+          {
+            "code": "global_only_key_ignored",
+            "file": "monitors/WAYLAND-1/shell.json",
+            "message": "`general.apps` is global-only and ignored in per-monitor config",
+            "path": "/general/apps",
+            "severity": "warning"
+          }
+        ],
+        "degraded": false,
+        "error_count": 0,
+        "warning_count": 1
+      },
+      "malformed_overlay": {
+        "detected": true,
+        "degraded": false,
+        "error_count": 1,
+        "effective_show_seconds": false,
+        "per_output": [],
+        "file_untouched": true,
+        "diagnostic": [
+          {
+            "code": "json_syntax",
+            "file": "monitors/WAYLAND-1/shell.json",
+            "message": "invalid JSON: key must be a string at line 1 column 3",
+            "severity": "error"
+          }
+        ]
+      },
+      "validate_with_bad_overlay_rc": 5,
+      "semantic_invalid_overlay": {
+        "detected": true,
+        "degraded": false,
+        "error_count": 1,
+        "effective_show_seconds": false,
+        "per_output": [],
+        "diagnostics": [
+          {
+            "code": "invalid_value",
+            "file": "monitors/WAYLAND-1/shell.json",
+            "message": "invalid configuration value: invalid type: string \"yes\", expected a boolean at line 1 column 36",
+            "path": "/bar/clock/showSeconds",
+            "severity": "error"
+          }
+        ]
+      },
+      "overlay_removed_recovers": true,
+      "per_monitor_disable": {
+        "applied": true,
+        "open_rc": 3,
+        "open_stdout": ""
+      }
+    }
+  },
+  "hotplug": {
+    "cycles": [
+      {
+        "cycle": 1,
+        "create_rc": 0,
+        "create_out": "ok",
+        "two_outputs": true,
+        "new_output": "HEADLESS-1",
+        "layers_two_outputs": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ],
+          "HEADLESS-1": [
+            "aster-drawers"
+          ]
+        },
+        "new_output_override_applied": true,
+        "open_on_new": {
+          "panel": "launcher",
+          "output": "HEADLESS-1"
+        },
+        "panel_on_new_visible": true,
+        "screenshot": "10_hotplug_1_HEADLESS-1.png",
+        "remove_rc": 0,
+        "removed_clean": true,
+        "panel_closed_on_removed_output": true,
+        "layers_after_remove": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        }
+      },
+      {
+        "cycle": 2,
+        "create_rc": 0,
+        "create_out": "ok",
+        "two_outputs": true,
+        "new_output": "HEADLESS-2",
+        "layers_two_outputs": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ],
+          "HEADLESS-2": [
+            "aster-drawers"
+          ]
+        },
+        "new_output_override_applied": true,
+        "open_on_new": {
+          "panel": "launcher",
+          "output": "HEADLESS-2"
+        },
+        "panel_on_new_visible": true,
+        "screenshot": "10_hotplug_2_HEADLESS-2.png",
+        "remove_rc": 0,
+        "removed_clean": true,
+        "panel_closed_on_removed_output": true,
+        "layers_after_remove": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        }
+      },
+      {
+        "cycle": 3,
+        "create_rc": 0,
+        "create_out": "ok",
+        "two_outputs": true,
+        "new_output": "HEADLESS-3",
+        "layers_two_outputs": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ],
+          "HEADLESS-3": [
+            "aster-drawers"
+          ]
+        },
+        "new_output_override_applied": true,
+        "open_on_new": {
+          "panel": "launcher",
+          "output": "HEADLESS-3"
+        },
+        "panel_on_new_visible": true,
+        "screenshot": "10_hotplug_3_HEADLESS-3.png",
+        "remove_rc": 0,
+        "removed_clean": true,
+        "panel_closed_on_removed_output": true,
+        "layers_after_remove": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        }
+      },
+      {
+        "panel_on_primary_survives_hotplug": true,
+        "panel_after_add": "launcher",
+        "panel_after_remove": "launcher",
+        "layers_final": {
+          "WAYLAND-1": [
+            "aster-drawers"
+          ]
+        }
+      }
+    ]
+  },
+  "doctor": {
+    "result": {
+      "rc": 0,
+      "ok": true,
+      "checks": {
+        "audio": "ok",
+        "compositor": "ok",
+        "config": "ok",
+        "launcher_source": "ok",
+        "shell_ipc": "ok"
+      }
+    }
+  },
+  "logs": {
+    "panics": 0,
+    "errors": []
+  },
+  "finished_at": "2026-12-26T08:35:21Z"
+}

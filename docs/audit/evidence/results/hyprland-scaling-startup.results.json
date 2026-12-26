@@ -1,0 +1,98 @@
+{
+  "suite": "hyprland-scaling",
+  "started_at": "2026-12-26T08:37:32Z",
+  "monitor_start": [
+    {
+      "name": "WAYLAND-1",
+      "width": 1233,
+      "height": 1416,
+      "scale": 1.5
+    }
+  ],
+  "startup": {
+    "ready": true,
+    "output": {
+      "description": "WAYLAND-1",
+      "focused": true,
+      "id": "WAYLAND-1",
+      "name": "WAYLAND-1",
+      "rect": {
+        "height": 1416,
+        "width": 1233,
+        "x": 0,
+        "y": 0
+      },
+      "refresh_mhz": 60000,
+      "scale": 1.5,
+      "transform": "normal"
+    },
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    },
+    "memory": null
+  },
+  "launcher_at_scale2": {
+    "panel": "launcher",
+    "panel_output": "WAYLAND-1",
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "typed_at_scale2": {
+    "query": "aster",
+    "items": [
+      "Aster Beta",
+      "Aster Alpha",
+      "Aster Broken"
+    ]
+  },
+  "osd_at_scale2": {
+    "visible": true,
+    "osd_output": "WAYLAND-1",
+    "seq": 1
+  },
+  "live_eval": {
+    "rc": 0,
+    "stdout": "ok\n",
+    "stderr": ""
+  },
+  "live_scale_change": {
+    "monitors": [
+      {
+        "name": "WAYLAND-1",
+        "width": 1233,
+        "height": 1416,
+        "scale": 1.5
+      }
+    ],
+    "shell_output_scale": 1.5,
+    "shell_output_rect": {
+      "height": 1416,
+      "width": 1233,
+      "x": 0,
+      "y": 0
+    },
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "launcher_after_live_scale": {
+    "panel": "launcher",
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "log_problems": [],
+  "doctor": {
+    "rc": 0
+  },
+  "finished_at": "2026-12-26T08:37:44Z"
+}

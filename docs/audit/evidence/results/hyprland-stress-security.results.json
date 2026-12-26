@@ -1,0 +1,221 @@
+{
+  "suite": "hyprland-stress-security",
+  "started_at": "2026-12-26T08:35:39Z",
+  "symlink_config": {
+    "checks": {
+      "created_symlink": true,
+      "initial": [
+        1111,
+        1,
+        false
+      ],
+      "external_edit_via_symlink_detected": [
+        1222,
+        2,
+        false
+      ],
+      "config_set_rc": 0,
+      "config_set_output": "{\n  \"degraded\": false,\n  \"diagnostics\": [],\n  \"key\": \"osd.hideDelay\",\n  \"ok\": true,\n  \"revision\": 2\n}",
+      "still_symlink_after_set": true,
+      "target_hide_delay": 1333,
+      "post_set_auto_reload": [
+        1333,
+        3,
+        false
+      ]
+    }
+  },
+  "resource_baseline": {
+    "process": {
+      "VmRSS": "343848 kB",
+      "Threads": "11",
+      "fds": 49,
+      "Pss": "143144 kB",
+      "Private_Clean": "16304 kB",
+      "Private_Dirty": "106616 kB"
+    }
+  },
+  "long_subscription": {
+    "checks": {
+      "ack": {
+        "v": 1,
+        "id": 1,
+        "ok": true,
+        "result": {
+          "protocol_version": 1,
+          "subscribed": [
+            "state.changed"
+          ]
+        }
+      },
+      "duration_s": 61.3,
+      "toggle_cycles": 250,
+      "events_received": 250,
+      "subscriber_closed": false,
+      "subscriber_error": null,
+      "first_seq": 16,
+      "last_seq": 265,
+      "other_events": {},
+      "memory_samples": [
+        {
+          "t_s": 0,
+          "mem": {
+            "VmRSS": "358728 kB",
+            "Threads": "11",
+            "fds": 51,
+            "Pss": "151384 kB",
+            "Private_Clean": "16304 kB",
+            "Private_Dirty": "114856 kB"
+          }
+        },
+        {
+          "t_s": 20.2,
+          "mem": {
+            "VmRSS": "359444 kB",
+            "Threads": "10",
+            "fds": 51,
+            "Pss": "152275 kB",
+            "Private_Clean": "16544 kB",
+            "Private_Dirty": "115500 kB"
+          }
+        },
+        {
+          "t_s": 40.1,
+          "mem": {
+            "VmRSS": "353052 kB",
+            "Threads": "10",
+            "fds": 54,
+            "Pss": "145587 kB",
+            "Private_Clean": "16544 kB",
+            "Private_Dirty": "108812 kB"
+          }
+        },
+        {
+          "t_s": 60.1,
+          "mem": {
+            "VmRSS": "346232 kB",
+            "Threads": "10",
+            "fds": 51,
+            "Pss": "138767 kB",
+            "Private_Clean": "16544 kB",
+            "Private_Dirty": "101992 kB"
+          }
+        }
+      ],
+      "layers_after": {
+        "WAYLAND-1": [
+          "aster-drawers"
+        ]
+      },
+      "panel_after": "none"
+    }
+  },
+  "ipc_performance": {
+    "checks": {
+      "requests": 1000,
+      "errors": 0,
+      "total_s": 0.033,
+      "avg_ms": 0.032,
+      "p50_ms": 0.03,
+      "p95_ms": 0.039,
+      "p99_ms": 0.071,
+      "max_ms": 0.125,
+      "memory_after": {
+        "VmRSS": "346232 kB",
+        "Threads": "10",
+        "fds": 51,
+        "Pss": "138767 kB",
+        "Private_Clean": "16544 kB",
+        "Private_Dirty": "101992 kB"
+      }
+    }
+  },
+  "connection_saturation": {
+    "checks": {
+      "open_error_at": {
+        "i": 63,
+        "error": "TimeoutError('timed out')"
+      },
+      "held_connections": 63,
+      "next_response_within_1s": false,
+      "next_wait_ms": 1000.9,
+      "next_after_release_ok": true,
+      "next_after_release_ms": 0.2,
+      "normal_after_release_ok": true,
+      "memory_after": {
+        "VmRSS": "346768 kB",
+        "Threads": "10",
+        "fds": 51,
+        "Pss": "139303 kB",
+        "Private_Clean": "16544 kB",
+        "Private_Dirty": "102528 kB"
+      }
+    }
+  },
+  "slow_subscriber": {
+    "checks": {
+      "ack": true,
+      "flood_toggles": 700,
+      "flood_ok": 700,
+      "flood_ms": 2188.2,
+      "alive_during_flood": true,
+      "drain_lines": 167,
+      "server_closed_slow_subscriber": true,
+      "still_reachable": true,
+      "shell_alive": true,
+      "log_hints": [],
+      "memory_after": {
+        "VmRSS": "347600 kB",
+        "Threads": "10",
+        "fds": 49,
+        "Pss": "140135 kB",
+        "Private_Clean": "16544 kB",
+        "Private_Dirty": "103360 kB"
+      }
+    }
+  },
+  "resource_after_stress": {
+    "process": {
+      "VmRSS": "347600 kB",
+      "Threads": "10",
+      "fds": 50,
+      "Pss": "140135 kB",
+      "Private_Clean": "16544 kB",
+      "Private_Dirty": "103360 kB"
+    }
+  },
+  "resource_delta": {
+    "baseline_vs_after": {
+      "rss_kb_baseline": "343848 kB",
+      "rss_kb_after": "347600 kB",
+      "pss_kb_baseline": "143144 kB",
+      "pss_kb_after": "140135 kB",
+      "fds_baseline": 49,
+      "fds_after": 50,
+      "threads_baseline": "11",
+      "threads_after": "10"
+    }
+  },
+  "socket_path_handling": {
+    "checks": {
+      "pre": {
+        "parent_mode": "0o755",
+        "victim_is_regular_file": true,
+        "victim_content": "AUDIT SENTINEL: this regular file must not be deleted by --socket\n"
+      },
+      "post": {
+        "parent_mode_after": "0o700",
+        "victim_path_now_socket": true,
+        "victim_regular_file_still_exists": false,
+        "victim_content_after": null,
+        "socket_mode": "0o600",
+        "shell_uses_this_socket": "hyprland"
+      },
+      "finding": "--socket <path> chmods the supplied parent directory to 0700 and, when <path> already exists but is not a connectable socket, unlinks it before binding; a regular file at that path is deleted."
+    }
+  },
+  "logs": {
+    "panics_or_errors": []
+  },
+  "finished_at": "2026-12-26T08:36:56Z"
+}

@@ -1,0 +1,566 @@
+{
+  "suite": "niri-live",
+  "started_at": "2026-12-26T08:40:06Z",
+  "niri_start": {
+    "socket": "/tmp/csa/run/niri.wayland-1.959938.sock",
+    "version": {
+      "cli": "26.04 (v26.04-modified)",
+      "compositor": "26.04 (v26.04-modified)"
+    },
+    "outputs": {
+      "winit": {
+        "name": "winit",
+        "make": "Smithay",
+        "model": "Winit",
+        "serial": null,
+        "physical_size": null,
+        "modes": [
+          {
+            "width": 1233,
+            "height": 1416,
+            "refresh_rate": 60000,
+            "is_preferred": true
+          }
+        ],
+        "current_mode": 0,
+        "is_custom_mode": true,
+        "vrr_supported": false,
+        "vrr_enabled": false,
+        "logical": {
+          "x": 0,
+          "y": 0,
+          "width": 1233,
+          "height": 1416,
+          "scale": 1.0,
+          "transform": "Flipped180"
+        }
+      }
+    },
+    "workspaces": [
+      {
+        "id": 1,
+        "idx": 1,
+        "name": null,
+        "output": "winit",
+        "is_urgent": false,
+        "is_active": true,
+        "is_focused": true,
+        "active_window_id": null
+      }
+    ],
+    "layers_empty": []
+  },
+  "baseline": {
+    "ready": true,
+    "state_summary": {
+      "compositor": "niri",
+      "compositor_version": "26.04",
+      "panel": "none",
+      "focused_output": "winit"
+    },
+    "compositor_health": {
+      "last_success_ms": 1798274406683,
+      "since_ms": 1798274406683,
+      "state": "available"
+    },
+    "capabilities": {
+      "config_language": "kdl",
+      "cursor_position": {
+        "note": "Niri IPC does not expose cursor position",
+        "support": "unsupported"
+      },
+      "global_shortcuts": {
+        "type": "compositor_bindings"
+      },
+      "idle_notify": {
+        "note": "logind/idle integration arrives in a later slice",
+        "support": "partial"
+      },
+      "keyboard_layout_switch": {
+        "support": "native"
+      },
+      "kind": "niri",
+      "layer_blur": {
+        "type": "whole_surface"
+      },
+      "modal_focus": "exclusive_layer",
+      "screen_capture": {
+        "type": "portal",
+        "verified": false
+      },
+      "session_lock_restore": {
+        "note": "Niri has no session-lock restore option",
+        "support": "unsupported"
+      },
+      "special_workspaces": {
+        "note": "Niri has no special-workspace type; hide special workspace controls",
+        "support": "unsupported"
+      },
+      "surface_topology": "sized_regions",
+      "version": "26.04",
+      "window_groups": {
+        "note": "Niri columns/tabs are not Aster window groups; controls are hidden",
+        "support": "unsupported"
+      },
+      "window_preview": {
+        "note": "Niri window preview capture is not implemented",
+        "support": "unsupported"
+      },
+      "window_rules": {
+        "note": "Niri window rules are KDL config, not runtime IPC",
+        "support": "partial"
+      },
+      "workspace_model": "scrollable_columns"
+    },
+    "outputs": [
+      {
+        "description": "Smithay Winit",
+        "focused": true,
+        "id": "winit",
+        "name": "winit",
+        "rect": {
+          "height": 1416,
+          "width": 1233,
+          "x": 0,
+          "y": 0
+        },
+        "refresh_mhz": 60000,
+        "scale": 1.0,
+        "transform": "flipped180"
+      }
+    ],
+    "workspaces": [
+      {
+        "active": true,
+        "focused": true,
+        "id": "1",
+        "index": 1,
+        "name": "1",
+        "occupied": false,
+        "output": "winit",
+        "special": false,
+        "urgent": false
+      }
+    ],
+    "audio": {
+      "health": {
+        "last_success_ms": 1798274406736,
+        "since_ms": 1798274406704,
+        "state": "available"
+      },
+      "muted": false,
+      "sink": {
+        "description": "Built-in Audio Analog Stereo",
+        "name": "alsa_output.pci-0000_00_1f.3.analog-stereo"
+      },
+      "volume": 0.0
+    },
+    "desktop_entry_count": 3,
+    "layers": [
+      {
+        "namespace": "aster-bar",
+        "output": "winit",
+        "layer": "Top",
+        "surface": null,
+        "raw_keys": [
+          "keyboard_interactivity",
+          "layer",
+          "namespace",
+          "output"
+        ]
+      }
+    ],
+    "layers_raw": [
+      {
+        "namespace": "aster-bar",
+        "output": "winit",
+        "layer": "Top",
+        "keyboard_interactivity": "None"
+      }
+    ]
+  },
+  "launcher": {
+    "checks": {
+      "open_result": {
+        "launcher": {
+          "count": 3,
+          "query": "",
+          "selected": 0
+        },
+        "output": "winit",
+        "panel": "launcher"
+      },
+      "opened": {
+        "panel": "launcher",
+        "panel_output": "winit",
+        "layers": [
+          {
+            "namespace": "aster-bar",
+            "output": "winit",
+            "layer": "Top",
+            "surface": null,
+            "raw_keys": [
+              "keyboard_interactivity",
+              "layer",
+              "namespace",
+              "output"
+            ]
+          },
+          {
+            "namespace": "aster-launcher",
+            "output": "winit",
+            "layer": "Top",
+            "surface": null,
+            "raw_keys": [
+              "keyboard_interactivity",
+              "layer",
+              "namespace",
+              "output"
+            ]
+          }
+        ]
+      },
+      "typed_query": "aster",
+      "typed_items": [
+        "Aster Beta",
+        "Aster Alpha",
+        "Aster Broken"
+      ],
+      "after_down": 1,
+      "after_down_item": "Aster Alpha",
+      "enter_launched_alpha": true,
+      "marker": "alpha",
+      "layers_after_launch": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ],
+      "no_results_count": 0,
+      "escape_closed": true,
+      "layers_after_close": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ],
+      "toggle_10_alternating": true,
+      "layers_after_toggles": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        },
+        {
+          "namespace": "aster-launcher",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ],
+      "layers_final": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ]
+    }
+  },
+  "window_workspace": {
+    "checks": {
+      "focused": {
+        "title": "Niri Audit Window",
+        "app_id": "zenity",
+        "workspace": "1",
+        "output": "winit"
+      },
+      "windows": [
+        {
+          "app_id": "zenity",
+          "floating": true,
+          "focused": true,
+          "fullscreen": false,
+          "id": "2",
+          "output": "winit",
+          "title": "Niri Audit Window",
+          "workspace": "1"
+        }
+      ],
+      "workspaces": [
+        {
+          "active": true,
+          "focused": true,
+          "id": "1",
+          "index": 1,
+          "name": "1",
+          "occupied": true,
+          "output": "winit",
+          "special": false,
+          "urgent": false
+        },
+        {
+          "active": false,
+          "focused": false,
+          "id": "2",
+          "index": 2,
+          "name": "2",
+          "occupied": false,
+          "output": "winit",
+          "special": false,
+          "urgent": false
+        }
+      ],
+      "focus_ws2_rc": 0,
+      "focus_ws2_out": "",
+      "workspaces_after_focus_2": [
+        {
+          "active": false,
+          "focused": false,
+          "id": "1",
+          "index": 1,
+          "name": "1",
+          "occupied": true,
+          "output": "winit",
+          "special": false,
+          "urgent": false
+        },
+        {
+          "active": true,
+          "focused": true,
+          "id": "2",
+          "index": 2,
+          "name": "2",
+          "occupied": false,
+          "output": "winit",
+          "special": false,
+          "urgent": false
+        }
+      ],
+      "focus_ws1_rc": 0,
+      "close_window_rc": 0,
+      "closed_clean": true,
+      "layers_after_close": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ]
+    }
+  },
+  "osd": {
+    "checks": {
+      "osd_latency_ms": 120.9,
+      "osd_state": {
+        "muted": false,
+        "output": "winit",
+        "seq": 1,
+        "visible": true,
+        "volume": 0.3699951171875
+      },
+      "layers_during_osd": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        },
+        {
+          "namespace": "aster-osd",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ],
+      "osd_hidden_ms": 1567.3,
+      "osd_hidden": true,
+      "layers_after_osd": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ]
+    }
+  },
+  "config_states": {
+    "checks": {
+      "per_monitor": {
+        "applied": true,
+        "show_seconds": true,
+        "diagnostics": [
+          {
+            "code": "global_only_key_ignored",
+            "file": "monitors/winit/shell.json",
+            "message": "`general.apps` is global-only and ignored in per-monitor config",
+            "path": "/general/apps",
+            "severity": "warning"
+          }
+        ],
+        "degraded": false
+      },
+      "malformed_global": {
+        "degraded": true,
+        "error_count": 1,
+        "revision": 2,
+        "load_error": 2000
+      },
+      "launcher_under_degraded": "launcher",
+      "recovered": true,
+      "disabled": {
+        "applied": true,
+        "open_rc": 3,
+        "open_err": "{\n  \"error\": {\n    \"code\": \"unsupported_capability\",\n    \"message\": \"output `winit` is disabled in configuration\"\n  },\n  \"ok\": false\n}",
+        "layers_when_disabled": []
+      }
+    }
+  },
+  "restart": {
+    "checks": {
+      "layers_gone_after_sigkill": true,
+      "layers_after_kill": [],
+      "socket_left": true,
+      "restart_ready": true,
+      "layers_after_restart": [
+        {
+          "namespace": "aster-bar",
+          "output": "winit",
+          "layer": "Top",
+          "surface": null,
+          "raw_keys": [
+            "keyboard_interactivity",
+            "layer",
+            "namespace",
+            "output"
+          ]
+        }
+      ],
+      "panel_after_restart": "none",
+      "doctor": {
+        "rc": 0,
+        "ok": true,
+        "checks": {
+          "audio": "ok",
+          "compositor": "ok",
+          "config": "ok",
+          "launcher_source": "ok",
+          "shell_ipc": "ok"
+        }
+      }
+    }
+  },
+  "output_controls": {
+    "checks": {
+      "niri_output_help": "Change output configuration temporarily.\n\nThe configuration is changed temporarily and not saved into the config file. If the output configuration subsequently changes in the config file, these temporary changes will be forgotten.\n\nUsage: niri msg output <OUTPUT> <ACTION>\n\nActions:\n  off          Turn off the output\n  on           Turn on the output\n  mode         Set the output mode\n  custom-mode  Set a custom output mode\n  modeline     Set a custom VESA CVT modeline\n  scale        Set the output scale\n  transform    Set the output transform\n  position     Set the output position\n  vrr          Set the variable refresh rate mode\n  help         Print this message or the help of the given subcommand(s)\n\nArguments:\n  <OUTPUT>\n          Output name.\n          \n          Run `niri msg outputs` to see the output names.\n\nOptions:\n  -h, --help\n          Print help (see a summary with '-h')\n",
+      "niri_action_candidates": [
+        "focus-window-or-workspace-down",
+        "Focus the window or the workspace below",
+        "focus-window-or-workspace-up",
+        "Focus the window or the workspace above",
+        "Move the focused column to the start of the workspace",
+        "Move the focused column to the end of the workspace",
+        "Move the focused column to a specific index on its workspace",
+        "move-window-down-or-to-workspace-down",
+        "Move the focused window down in a column or to the workspace below",
+        "move-window-up-or-to-workspace-up",
+        "Move the focused window up in a column or to the workspace above",
+        "focus-workspace-down",
+        "Focus the workspace below",
+        "focus-workspace-up",
+        "Focus the workspace above",
+        "focus-workspace",
+        "Focus a workspace by reference (index or name)",
+        "focus-workspace-previous",
+        "Focus the previous workspace",
+        "move-window-to-workspace-down"
+      ]
+    }
+  },
+  "logs": {
+    "first_shell_tail": [
+      "2026-12-26T08:40:06.659726Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_niri/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf",
+      "2026-12-26T08:40:06.670891Z  INFO shell.ui: compositor adapter ready compositor=Niri version=26.04 topology=SizedRegions layer_blur=WholeSurface config_language=kdl",
+      "2026-12-26T08:40:06.671203Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1",
+      "2026-12-26T08:40:06.683092Z  INFO compositor.niri: niri event stream connected reconnected=false",
+      "2026-12-26T08:40:06.683646Z  INFO shell.ui: aster-shell ready revision=1",
+      "2026-12-26T08:40:06.683682Z  INFO controller: compositor health changed state=Available",
+      "2026-12-26T08:40:06.683795Z  INFO shell.ui: bound output to layer surfaces output=winit width=1233 height=1416 scale=1 connector=Some(\"winit\") topology=SizedRegions",
+      "2026-12-26T08:40:08.969354Z  INFO controller: launched application id=aster-alpha.desktop name=Aster Alpha",
+      "2026-12-26T08:40:15.847022Z  INFO controller: configuration reloaded revision=2 warnings=1",
+      "2026-12-26T08:40:16.539734Z  WARN controller: configuration is invalid; continuing with last-known-good settings diagnostics=[Diagnostic { severity: Error, code: \"json_syntax\", path: None, message: \"invalid JSON: key must be a string at line 1 column 2\", file: None }]",
+      "2026-12-26T08:40:16.845847Z  INFO controller: configuration reloaded revision=3 warnings=0",
+      "2026-12-26T08:40:17.246008Z  INFO controller: configuration reloaded revision=4 warnings=0",
+      "2026-12-26T08:40:17.250202Z  INFO shell.ui: destroyed layer surfaces for removed output output=winit",
+      "2026-12-26T08:40:17.943639Z  INFO controller: configuration reloaded revision=5 warnings=0",
+      "2026-12-26T08:40:17.943717Z  INFO shell.ui: bound output to layer surfaces output=winit width=1233 height=1416 scale=1 connector=Some(\"winit\") topology=SizedRegions"
+    ],
+    "first_shell_problems": [
+      "2026-12-26T08:40:16.539734Z  WARN controller: configuration is invalid; continuing with last-known-good settings diagnostics=[Diagnostic { severity: Error, code: \"json_syntax\", path: None, message: \"invalid JSON: key must be a string at line 1 column 2\", file: None }]"
+    ],
+    "second_shell_problems": []
+  },
+  "finished_at": "2026-12-26T08:40:18Z"
+}

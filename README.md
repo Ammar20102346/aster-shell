@@ -4,6 +4,8 @@ Aster is a Rust + GTK4 Wayland desktop shell for Hyprland: a vertical multi-moni
 
 This repository is a **vertical slice** (foundation + five end-to-end features), not yet a full desktop shell. It intentionally contains no placeholder pages for features outside this slice.
 
+> **Audit status (2026-12-26):** an adversarial parity/release audit against Caelestia shell v2.6.0 (commit `e357dfb2`) found this repository **not feature-complete and not release-ready**. In particular, lock screen/authentication, notifications, dashboard/media, tray, network, Bluetooth, Nexus settings, installer/updater/rollback and many other reference features are absent, and reproducible IPC/socket robustness defects were found. See [docs/audit/FINAL_PARITY_REPORT.md](docs/audit/FINAL_PARITY_REPORT.md) and [docs/audit/RELEASE_READINESS_REPORT.md](docs/audit/RELEASE_READINESS_REPORT.md). The implemented slice was live-verified on Hyprland 0.57.2 and (core paths) nested Niri 26.04.
+
 ## Features
 
 - **Multi-monitor bar** (layer namespace `aster-drawers`, Top layer): border frame, original Aster sparkle logo, workspaces pill, rotated active-window title with real app icon, clock and audio status. One layer surface per output, bound to GDK monitors by connector → geometry → single-output fallback, with live geometry/scale/hotplug reconciliation.
@@ -20,7 +22,7 @@ This repository is a **vertical slice** (foundation + five end-to-end features),
 | --- | --- |
 | `aster-core` | Pure domain models and reducer, cancel token, IPC DTOs, design tokens. No GTK, filesystem or sockets. |
 | `aster-config` | Typed schema, validation/diagnostics, per-monitor overlay, atomic updates, watcher and last-known-good store. |
-| `aster-compositor` | Compositor-neutral `CompositorSession` trait, capabilities, real Hyprland adapter (native sockets, Lua dispatchers, reconnect/resync), Niri adapter (present, unverified), test double. |
+| `aster-compositor` | Compositor-neutral `CompositorSession` trait, capabilities, real Hyprland adapter (native sockets, Lua dispatchers, reconnect/resync), Niri adapter (nested Niri 26.04 core paths verified in the 2026-12-26 audit; live output-config refresh gap documented, no real-hardware verification), test double. |
 | `aster-services` | Desktop-entry discovery/search/launch and PipeWire/Pulse audio client, plus test doubles. |
 | `aster-ui` (lib + `aster-shell` bin) | GTK4 layer surfaces, Cairo/Pango rendering, surface manager, controller actor, IPC server, structured logging, session wiring. |
 | `aster-cli` (`aster` bin) | CLI client, config validate/set, `doctor` diagnostics. |
@@ -113,7 +115,7 @@ Screenshots (`evidence/`): `bar_idle.png`, `bar_focused_window.png`, `launcher_o
 - Launcher: application search only (no `>` action modes/calculator/scheme/wallpaper/variant), no frequency database or clear button.
 - OSD: volume only (no microphone/brightness sliders), vector speaker icon instead of Material Symbols glyph.
 - Clock is 24-hour; locale 12h/AM-PM not implemented. Icons are drawn vectors or GTK icon-theme assets.
-- Niri: adapter and sized-surface topology are present but **not verified**; this milestone targets Hyprland only.
+- Niri: core paths were live-verified in the 2026-12-26 audit on nested Niri 26.04 (`v26.04-modified`, winit backend); however live output/scale config refresh is not observed (the adapter ignores `ConfigLoaded`), output hotplug is unverified, and real-hardware Niri was not tested. See `docs/audit/`.
 - Actual physical key presses were not synthesized; keybind registration, identical dispatcher execution via compositor IPC, and CLI toggling were verified. Desktop focus/IME/AT-SPI behavior needs real-session manual verification.
 
 ## Next milestone

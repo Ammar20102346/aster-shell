@@ -1,0 +1,57 @@
+{
+  "suite": "ipc-subscriber-disconnect-leak",
+  "started_at": "2026-12-26T08:57:31Z",
+  "baseline": {
+    "healthy": true,
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    }
+  },
+  "after_64_dead_subscribers": {
+    "subscribe_ack_ok": 64,
+    "raw_state_within_1_5s": false,
+    "raw_result": {
+      "_error": "TimeoutError('timed out')"
+    },
+    "raw_elapsed_ms": 1500.9
+  },
+  "cli_state_while_saturated": {
+    "rc": 3,
+    "stdout": "",
+    "stderr": "{\n  \"error\": {\n    \"code\": \"service_unavailable\",\n    \"message\": \"aster-shell is not reachable at /tmp/csa/run/aster/shell.sock: Resource temporarily unavailable (os error 11)\"\n  },\n  \"ok\": false\n}\n",
+    "elapsed_ms": 6257.0
+  },
+  "after_one_pipewire_event": {
+    "recovered": true,
+    "recovery_ms": 67.8,
+    "recovered_health": {
+      "last_success_ms": 1798275460216,
+      "since_ms": 1798275451697,
+      "state": "available"
+    },
+    "layers": {
+      "WAYLAND-1": [
+        "aster-drawers"
+      ]
+    },
+    "shell_alive": true
+  },
+  "logs": {
+    "tail": [
+      "2026-12-26T08:57:31.657290Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_ipc_leak/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf",
+      "2026-12-26T08:57:31.664320Z  INFO shell.ui: compositor adapter ready compositor=Hyprland version=0.57.2 topology=FullscreenOverlay layer_blur=AlphaCutoff config_language=lua",
+      "2026-12-26T08:57:31.664720Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1",
+      "2026-12-26T08:57:31.664909Z  INFO compositor.hyprland: compositor event stream connected reconnected=false",
+      "2026-12-26T08:57:31.680564Z  INFO shell.ui: aster-shell ready revision=1",
+      "2026-12-26T08:57:31.680607Z  INFO controller: compositor health changed state=Available",
+      "2026-12-26T08:57:31.680694Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some(\"WAYLAND-1\") topology=FullscreenOverlay"
+    ],
+    "closed_with_error_count": 0,
+    "accept_failed": 0,
+    "panics": 0
+  },
+  "finding": "events.subscribe handlers do not read the client socket while waiting for events, so a client that closes without another event leaves its connection task and semaphore permit allocated; 64 subscribe+close cycles block new IPC requests until an unrelated shell event triggers a failed write.",
+  "finished_at": "2026-12-26T08:57:40Z"
+}

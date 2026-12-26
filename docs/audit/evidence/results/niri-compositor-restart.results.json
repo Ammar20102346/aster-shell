@@ -1,0 +1,24 @@
+{
+  "suite": "niri-compositor-restart",
+  "started_at": "2026-12-26T08:58:05Z",
+  "niri1": {
+    "sock": "/tmp/csa/run/niri.wayland-1.1037242.sock"
+  },
+  "initial_ready": true,
+  "after_niri_loss": {
+    "shell_rc": 1,
+    "alive_5s": false,
+    "log_tail": ": registered bundled Google Sans Flex font=/tmp/opencode/audit/h_niri_restart/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf\n2026-12-26T08:58:06.324625Z  INFO shell.ui: compositor adapter ready compositor=Niri version=26.04 topology=SizedRegions layer_blur=WholeSurface config_language=kdl\n2026-12-26T08:58:06.324956Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1\n2026-12-26T08:58:06.336520Z  INFO compositor.niri: niri event stream connected reconnected=false\n2026-12-26T08:58:06.336577Z  INFO shell.ui: aster-shell ready revision=1\n2026-12-26T08:58:06.336611Z  INFO controller: compositor health changed state=Available\n2026-12-26T08:58:06.336690Z  INFO shell.ui: bound output to layer surfaces output=winit width=1233 height=1416 scale=1 connector=Some(\"winit\") topology=SizedRegions\nGdk-Message: 11:58:06.496: Error flushing display: Connection reset by peer\n"
+  },
+  "recovered": {
+    "ready": true,
+    "layers": [
+      "aster-bar"
+    ],
+    "panel": "none",
+    "doctor_rc": 0,
+    "log_tail": "FO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1\n2026-12-26T08:58:06.704853Z  INFO compositor.niri: niri event stream connected reconnected=false\n2026-12-26T08:58:06.704960Z  INFO shell.ui: aster-shell ready revision=1\n2026-12-26T08:58:06.704993Z  INFO controller: compositor health changed state=Available\n2026-12-26T08:58:06.705069Z  INFO shell.ui: bound output to layer surfaces output=winit width=1233 height=1416 scale=1 connector=Some(\"winit\") topology=SizedRegions\n"
+  },
+  "log2_problems": [],
+  "finished_at": "2026-12-26T08:58:07Z"
+}

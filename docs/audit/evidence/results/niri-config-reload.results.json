@@ -1,0 +1,107 @@
+{
+  "suite": "niri-config-reload-probe",
+  "before": {
+    "niri": {
+      "winit": {
+        "name": "winit",
+        "make": "Smithay",
+        "model": "Winit",
+        "serial": null,
+        "physical_size": null,
+        "modes": [
+          {
+            "width": 1233,
+            "height": 1416,
+            "refresh_rate": 60000,
+            "is_preferred": true
+          }
+        ],
+        "current_mode": 0,
+        "is_custom_mode": true,
+        "vrr_supported": false,
+        "vrr_enabled": false,
+        "logical": {
+          "x": 0,
+          "y": 0,
+          "width": 1233,
+          "height": 1416,
+          "scale": 1.0,
+          "transform": "Flipped180"
+        }
+      }
+    },
+    "shell_scale": 1.0
+  },
+  "after": {
+    "niri": {
+      "winit": {
+        "name": "winit",
+        "make": "Smithay",
+        "model": "Winit",
+        "serial": null,
+        "physical_size": null,
+        "modes": [
+          {
+            "width": 1233,
+            "height": 1416,
+            "refresh_rate": 60000,
+            "is_preferred": true
+          }
+        ],
+        "current_mode": 0,
+        "is_custom_mode": true,
+        "vrr_supported": false,
+        "vrr_enabled": false,
+        "logical": {
+          "x": 0,
+          "y": 0,
+          "width": 822,
+          "height": 944,
+          "scale": 1.5,
+          "transform": "Flipped180"
+        }
+      }
+    },
+    "shell": {
+      "description": "Smithay Winit",
+      "focused": true,
+      "id": "winit",
+      "name": "winit",
+      "rect": {
+        "height": 1416,
+        "width": 1233,
+        "x": 0,
+        "y": 0
+      },
+      "refresh_mhz": 60000,
+      "scale": 1.0,
+      "transform": "flipped180"
+    },
+    "shell_health": {
+      "last_success_ms": 1798274493315,
+      "since_ms": 1798274493315,
+      "state": "available"
+    }
+  },
+  "niri_log_tail": [
+    "\u001b[2m2026-12-26T08:41:32.872696Z\u001b[0m \u001b[32m INFO\u001b[0m \u001b[2mniri\u001b[0m\u001b[2m:\u001b[0m starting version 26.04 (v26.04-modified)",
+    "\u001b[2m2026-12-26T08:41:32.872842Z\u001b[0m \u001b[34mDEBUG\u001b[0m \u001b[2mniri_config\u001b[0m\u001b[2m:\u001b[0m loaded config from \"/tmp/opencode/audit/h_niri_cfg/base/niri.kdl\"",
+    "\u001b[2m2026-12-26T08:41:32.999651Z\u001b[0m \u001b[34mDEBUG\u001b[0m \u001b[2mniri::backend::winit\u001b[0m\u001b[2m:\u001b[0m bound legacy EGL to wl_display",
+    "\u001b[2m2026-12-26T08:41:33.263891Z\u001b[0m \u001b[34mDEBUG\u001b[0m \u001b[2mniri::niri\u001b[0m\u001b[2m:\u001b[0m putting output winit at x=0 y=0",
+    "\u001b[2m2026-12-26T08:41:33.263935Z\u001b[0m \u001b[32m INFO\u001b[0m \u001b[2mniri\u001b[0m\u001b[2m:\u001b[0m listening on Wayland socket: wayland-1",
+    "\u001b[2m2026-12-26T08:41:33.263938Z\u001b[0m \u001b[32m INFO\u001b[0m \u001b[2mniri\u001b[0m\u001b[2m:\u001b[0m IPC listening on: /tmp/csa/run/niri.wayland-1.966030.sock",
+    "\u001b[2m2026-12-26T08:41:33.264078Z\u001b[0m \u001b[33m WARN\u001b[0m \u001b[2mniri::utils::xwayland::satellite\u001b[0m\u001b[2m:\u001b[0m error spawning xwayland-satellite at \"xwayland-satellite\", disabling integration: No such file or directory (os error 2)",
+    "\u001b[2m2026-12-26T08:41:33.264684Z\u001b[0m \u001b[33m WARN\u001b[0m \u001b[2mniri::cursor\u001b[0m\u001b[2m:\u001b[0m error loading xcursor default@24: no default icon",
+    "\u001b[2m2026-12-26T08:41:33.764807Z\u001b[0m \u001b[34mDEBUG\u001b[0m \u001b[2mniri_config\u001b[0m\u001b[2m:\u001b[0m loaded config from \"/tmp/opencode/audit/h_niri_cfg/base/niri.kdl\"",
+    "\u001b[2m2026-12-26T08:41:33.764939Z\u001b[0m \u001b[33m WARN\u001b[0m \u001b[2mniri::cursor\u001b[0m\u001b[2m:\u001b[0m error loading xcursor default@48: no default icon"
+  ],
+  "shell_log_tail": [
+    "2026-12-26T08:41:33.105148Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_niri_cfg/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf",
+    "2026-12-26T08:41:33.303623Z  INFO shell.ui: compositor adapter ready compositor=Niri version=26.04 topology=SizedRegions layer_blur=WholeSurface config_language=kdl",
+    "2026-12-26T08:41:33.303940Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1",
+    "2026-12-26T08:41:33.315482Z  INFO compositor.niri: niri event stream connected reconnected=false",
+    "2026-12-26T08:41:33.316252Z  INFO shell.ui: aster-shell ready revision=1",
+    "2026-12-26T08:41:33.316283Z  INFO controller: compositor health changed state=Available",
+    "2026-12-26T08:41:33.316376Z  INFO shell.ui: bound output to layer surfaces output=winit width=1233 height=1416 scale=1 connector=Some(\"winit\") topology=SizedRegions"
+  ]
+}

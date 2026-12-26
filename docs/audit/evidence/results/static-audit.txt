@@ -1,0 +1,169 @@
+=== unsafe blocks ===
+crates/aster-ui/src/ipc_server.rs:118:                Ok(uid) if uid == unsafe { libc::getuid() } => {}
+crates/aster-ui/src/fonts.rs:42:    let added = unsafe { FcConfigAppFontAddFile(std::ptr::null_mut(), c_path.as_ptr()) };
+crates/aster-config/src/store.rs:1000:            let rc = unsafe { libc::flock(file.as_raw_fd(), libc::LOCK_EX | libc::LOCK_NB) };
+crates/aster-config/src/store.rs:1018:        unsafe {
+crates/aster-config/src/paths.rs:46:                let uid = unsafe { libc::getuid() };
+crates/aster-services/src/desktop.rs:656:    unsafe {
+
+=== process/command usage ===
+crates/aster-ui/src/main.rs:253:    runtime.spawn(controller.run(comp_rx, audio_rx, config_rx, cmd_rx, intent_rx, cancel.child()));
+crates/aster-ui/src/main.rs:278:        runtime.spawn(async move {
+crates/aster-config/src/store.rs:403:            .spawn(move || {
+crates/aster-services/src/desktop.rs:642:        let mut c = Command::new(term);
+crates/aster-services/src/desktop.rs:648:        let mut c = Command::new(program);
+crates/aster-services/src/desktop.rs:657:        command.pre_exec(|| {
+crates/aster-services/src/desktop.rs:660:            if libc::setsid() == -1 {
+crates/aster-services/src/desktop.rs:666:    let mut child = command.spawn().map_err(|source| LaunchError::Spawn {
+crates/aster-services/src/desktop.rs:673:        .spawn(move || {
+crates/aster-services/src/desktop.rs:843:            exec_raw: format!("sh -c \"printf launched > {}\" -- %F", marker.display()),
+crates/aster-services/src/desktop.rs:850:        // Note: `sh -c` receives the extra `--` and dropped %F as positional args,
+crates/aster-services/src/audio.rs:125:        .spawn(move || supervisor_loop(rx, events, cancel, server, available_thread));
+crates/aster-compositor/src/niri.rs:79:        let mut cmd = Command::new(&self.bin);
+crates/aster-compositor/src/niri.rs:119:    let output = std::process::Command::new(bin)
+crates/aster-compositor/src/niri.rs:228:        let mut cmd = Command::new(&self.bin);
+crates/aster-compositor/src/niri.rs:332:            .spawn()
+
+=== privileged / credential strings in crates ===
+crates/aster-ui/tests/render_tests.rs:9:use aster_core::tokens::Rgba;
+crates/aster-ui/tests/render_tests.rs:193:fn bar_width_and_layout_follow_reference_tokens() {
+crates/aster-ui/tests/render_tests.rs:540:    assert_eq!(theme.tokens.rounding.extra_large, 14.0);
+crates/aster-ui/tests/render_tests.rs:541:    assert_eq!(theme.tokens.spacing.medium, 24.0);
+crates/aster-ui/tests/render_tests.rs:542:    assert!((theme.tokens.typography.body.medium.size_px - 14.0 * 4.0 / 3.0 * 1.5).abs() < 0.01);
+crates/aster-ui/tests/render_tests.rs:543:    assert_eq!(theme.tokens.typography.body.medium.family, "Google Sans Flex");
+crates/aster-ui/tests/render_tests.rs:544:    assert!((theme.tokens.motion.normal_ms - 200.0).abs() < 0.001);
+crates/aster-ui/tests/ipc_server_tests.rs:9:use aster_core::CancelToken;
+crates/aster-ui/tests/ipc_server_tests.rs:37:    let cancel = CancelToken::new();
+crates/aster-ui/tests/ipc_server_tests.rs:118:    let err = match start_ipc_server(socket.clone(), cmd_tx2, events_tx2, CancelToken::new()) {
+crates/aster-ui/tests/ipc_server_tests.rs:137:    let cancel = CancelToken::new();
+crates/aster-ui/tests/ipc_server_tests.rs:165:    let cancel2 = CancelToken::new();
+crates/aster-ui/tests/ipc_server_tests.rs:179:    let cancel = CancelToken::new();
+crates/aster-ui/tests/ipc_server_tests.rs:235:    let cancel = CancelToken::new();
+crates/aster-ui/tests/controller_tests.rs:15:    AudioSink, AudioState, CancelToken, DomainState, Health, HealthState, LauncherState, OutputId,
+crates/aster-ui/tests/controller_tests.rs:37:    cancel: CancelToken,
+crates/aster-ui/tests/controller_tests.rs:99:        let cancel = CancelToken::new();
+crates/aster-ui/src/ipc_server.rs:14:use aster_core::CancelToken;
+crates/aster-ui/src/ipc_server.rs:77:    cancel: CancelToken,
+crates/aster-ui/src/ipc_server.rs:125:                    tracing::warn!(target: "ipc", error = %err, "could not query IPC peer credentials");
+crates/aster-ui/src/ipc_server.rs:211:    cancel: CancelToken,
+crates/aster-ui/src/ipc_server.rs:327:    cancel: &CancelToken,
+crates/aster-ui/src/controller.rs:231:        cancel: aster_core::CancelToken,
+crates/aster-ui/src/surfaces.rs:156:        self.panel_duration_ms = theme.tokens.motion.normal_ms.max(1.0);
+crates/aster-ui/src/surfaces.rs:157:        self.osd_duration_ms = theme.tokens.motion.expressive_fast_effects_ms.max(1.0);
+crates/aster-ui/src/surfaces.rs:543:    (theme.tokens.typography.body.small.size_px as f64 * 1.55)
+crates/aster-ui/src/surfaces.rs:556:    let right = search.right() - theme.tokens.padding.large as f64;
+crates/aster-ui/src/surfaces.rs:1001:                .tokens
+crates/aster-ui/src/surfaces.rs:1079:            anim.panel_duration_ms = theme.tokens.motion.normal_ms.max(1.0);
+crates/aster-ui/src/surfaces.rs:1152:                .tokens
+crates/aster-ui/src/surfaces.rs:1671:    let body = &theme.tokens.typography.body.small;
+crates/aster-ui/src/render.rs:17:use aster_core::tokens::{CubicBezier, Rgba};
+crates/aster-ui/src/render.rs:481:        family: &theme.tokens.typography.title.medium.family,
+crates/aster-ui/src/render.rs:587:                    family: &theme.tokens.typography.workspaces_family,
+crates/aster-ui/src/render.rs:588:                    px: theme.tokens.typography.body.small.size_px as f64,
+crates/aster-ui/src/render.rs:627:                    family: &theme.tokens.typography.label.small.family,
+crates/aster-ui/src/render.rs:652:        let icon_size = theme.tokens.typography.icon.medium_px as f64;
+crates/aster-ui/src/render.rs:673:        let gap = theme.tokens.spacing.small as f64;
+crates/aster-ui/src/render.rs:679:                family: &theme.tokens.typography.body.small.family,
+crates/aster-ui/src/render.rs:680:                px: theme.tokens.typography.body.small.size_px as f64,
+
+=== log macros around config/ipc/audio ===
+crates/aster-ui/src/ipc_server.rs:111:                    tracing::warn!(target: "ipc", error = %err, socket = %path_for_task.display(), "IPC accept failed");
+crates/aster-ui/src/ipc_server.rs:120:                    tracing::warn!(target: "ipc", uid, "rejected IPC connection from different UID");
+crates/aster-ui/src/ipc_server.rs:125:                    tracing::warn!(target: "ipc", error = %err, "could not query IPC peer credentials");
+crates/aster-ui/src/ipc_server.rs:143:                    tracing::debug!(target: "ipc", error = %err, "IPC connection closed with error");
+crates/aster-ui/src/ipc_server.rs:147:        tracing::info!(target: "ipc", socket = %path_for_task.display(), "IPC server stopped");
+crates/aster-ui/src/ipc_server.rs:392:                    tracing::warn!(target: "ipc", skipped, subscriber = %request.id, "disconnecting slow IPC event subscriber");
+crates/aster-ui/src/controller.rs:421:                    tracing::warn!(target: "controller", code = ?err.code, message = %err.message, "launcher toggle rejected");
+crates/aster-ui/src/controller.rs:570:            tracing::warn!(target: "controller", id = %item.id, "launcher activation failed: entry disappeared");
+crates/aster-ui/src/controller.rs:578:                tracing::info!(target: "controller", id = %entry.id, name = %entry.name, "launched application");
+crates/aster-ui/src/controller.rs:583:                tracing::warn!(target: "controller", id = %entry.id, error = %err, "failed to launch application");
+crates/aster-ui/src/main.rs:120:        tracing::warn!(target: "shell.desktop", warning, "desktop entry warning");
+crates/aster-ui/src/main.rs:212:            tracing::warn!(target: "config", error = %err, "configuration watcher failed to start; manual reload still works");
+crates/aster-ui/src/main.rs:240:        tracing::error!(target: "ipc", error = %err, "failed to bind shell IPC socket");
+crates/aster-ui/src/main.rs:257:    tracing::info!(target: "shell.ui", revision = view_rx.borrow().config_revision, "aster-shell ready");
+crates/aster-config/src/store.rs:377:                    tracing::warn!(target: "config", error = %err, "config watcher error");
+crates/aster-services/src/desktop.rs:189:                tracing::warn!(target: "service.desktop", pattern = %p, error = %err, "ignoring invalid launcher regex");
+
+=== shell exec / startup scripts / installer files ===
+assets
+Cargo.lock
+Cargo.toml
+crates
+evidence
+LICENSE
+NOTICE
+README.md
+target
+
+=== cargo clippy warnings ===
+12:warning: this `if` statement can be collapsed
+35:warning: this `if` statement can be collapsed
+56:warning: this `if` statement can be collapsed
+75:warning: constructor `rgba` has the same name as the type
+86:warning: `aster-core` (lib test) generated 4 warnings (run `cargo clippy --fix --lib -p aster-core --tests -- ` to apply 3 suggestions)
+
+=== socket handling code ===
+
+    if socket_path.exists() {
+        match std::os::unix::net::UnixStream::connect(&socket_path) {
+            Ok(_) => return Err(IpcServerError::AlreadyRunning(socket_path)),
+            Err(_) => {
+                // Stale socket (or non-socket file): remove before binding.
+                fs::remove_file(&socket_path).map_err(|e| IpcServerError::io(&socket_path, e))?;
+            }
+        }
+    }
+    let listener = UnixListener::bind(&socket_path).map_err(|e| IpcServerError::io(&socket_path, e))?;
+    fs::set_permissions(&socket_path, fs::Permissions::from_mode(0o600))
+        .map_err(|e| IpcServerError::io(&socket_path, e))?;
+
+    let guard = Arc::new(SocketGuard {
+        path: socket_path.clone(),
+    });
+    let path_for_task = socket_path.clone();
+    let join = tokio::spawn(async move {
+        let _guard = guard;
+        let semaphore = Arc::new(Semaphore::new(MAX_CONNECTIONS));
+        loop {
+            let accepted = tokio::select! {
+                _ = cancel.cancelled() => break,
+                res = listener.accept() => res,
+            };
+            let (stream, _addr) = match accepted {
+                Ok(pair) => pair,
+                Err(err) => {
+                    tracing::warn!(target: "ipc", error = %err, socket = %path_for_task.display(), "IPC accept failed");
+                    tokio::time::sleep(Duration::from_millis(50)).await;
+                    continue;
+                }
+            };
+            // Reject peers from another UID before reading any request.
+
+=== niri relevant events ===
+        if let Ok(mut guard) = self.latest.lock() {
+            *guard = Some(snapshot.clone());
+        }
+        Ok(snapshot)
+    }
+}
+
+fn relevant_event_line(line: &str) -> bool {
+    let Ok(value) = serde_json::from_str::<Value>(line) else {
+        return false;
+    };
+    let Some(obj) = value.as_object() else {
+        return false;
+    };
+    obj.keys().any(|key| {
+        matches!(
+            key.as_str(),
+            "WorkspacesChanged"
+                | "WorkspacesReordered"
+                | "WorkspaceActivated"
+                | "WorkspaceUrgencyChanged"
+                | "WorkspaceActiveWindowChanged"
+                | "WindowsChanged"
+                | "WindowOpenedOrChanged"
+                | "WindowClosed"
+                | "WindowFocusChanged"
+                | "WindowUrgencyChanged"

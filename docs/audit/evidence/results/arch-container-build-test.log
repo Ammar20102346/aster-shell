@@ -1,0 +1,41 @@
+Trying to pull docker.io/library/archlinux:latest...
+Pulling image //archlinux:latest inside systemd: setting pull timeout to 5m0s
+Getting image source signatures
+Copying blob sha256:844c1e93f594c3fa8e81ba24b999a543d71965d4e2b7515616dbdd25f6938503
+Copying blob sha256:ad824bf9064968ec9db10b6909f4ba5bf5dd5caaa05cf24045c6040cd8a2bc6f
+Copying config sha256:10ce2859f6a2d8d692579663dac9ac0d30c1af993dfb9b331468ce486fc3e0fb
+Writing manifest to image destination
+=== versions ===
+rustc 1.101.0 (4fe83d837 2026-12-22) (Arch Linux rust 1:1.101.0-1)
+cargo 1.101.0 (6b5fa4792 2026-12-16) (Arch Linux rust 1:1.101.0-1)
+gtk4 1:4.24.2-1;gtk4-layer-shell 1.3.0-1;pango 1:1.59.0-1;cairo 1.18.6-1;gdk-pixbuf2 2.44.8-1;libpulse 17.0+r134+g77d25a1e6-2;fontconfig 2:2.18.4-1;rust 1:1.101.0-1;gcc 16.2.1+r23+gd564253eb6c8-1;
+=== cargo test ===
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+=== cargo build --release ===
+   Compiling gsk4 v0.11.5
+   Compiling gtk4 v0.11.5
+   Compiling gtk4-layer-shell v0.9.0
+   Compiling aster-ui v0.1.0 (/work/crates/aster-ui)
+    Finished `release` profile [optimized] target(s) in 1m 26s
+-rwxr-xr-x 2 root root  3599984 Dec 26 08:59 target/release/aster
+-rwxr-xr-x 2 root root 10033272 Dec 26 08:59 target/release/aster-shell
+PODMAN_EXIT=0

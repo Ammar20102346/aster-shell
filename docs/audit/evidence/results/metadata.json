@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-26T09:00:10Z",
+  "aster_repo": "/home/ammar/Projects/aster-shell",
+  "aster_git_head": "88c133f49d16996ef5e62e08a154398bc362f4d8",
+  "aster_git_describe": "88c133f Initial Aster Shell vertical slice (Rust + GTK4 for Hyprland)",
+  "upstream_shell": "v2.6.0",
+  "upstream_shell_commit": "e357dfb27efd6fdc1313cf6f39e6003df4429a3b",
+  "upstream_cli": "v1.1.4",
+  "host_arch": "PRETTY_NAME=\"Arch Linux\"",
+  "host_kernel": "7.3.9-arch1-1",
+  "host_rustc": "rustc 1.100.1 (20ddd0171 2026-11-25) (Arch Linux rust 1:1.100.1-2)",
+  "host_cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05) (Arch Linux rust 1:1.100.1-2)",
+  "host_hyprland": "Hyprland 0.57.2 built from branch v0.57.2 at commit 11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947 clean (VERSION: bump to 0.57.2).",
+  "host_niri_binary": "niri 26.04 (v26.04-modified)",
+  "host_gtk4": "gtk4 1:4.24.2-1\ngtk4-layer-shell 1.3.0-1\npango 1:1.59.0-1\ncairo 1.18.6-1\ngdk-pixbuf2 2.44.8-1\nlibpulse 17.0+r134+g77d25a1e6-2\nfontconfig 2:2.18.4-1\npipewire 1:1.6.12-1\nrust 1:1.100.1-2",
+  "host_quickshell": "quickshell-git 0.3.2.r11.g9b0f339-1\ncaelestia-shell 2.5.0-1\ncaelestia-cli 1.1.3-1",
+  "host_parent_follow_mouse": "int: 1",
+  "cargo_test_summary_host": "59 passed, 0 failed",
+  "cargo_clippy_warning_lines_host": 76,
+  "cargo_build_release_host": "Finished `release` profile [optimized] target(s) in 0.15s",
+  "upstream_shell_tag_object": "6fd40ab8527d072686ea9f8e2376ad81dfea16cd",
+  "upstream_cli_commit": "0a835419036758daa3600c50a52f38f2a4136e80",
+  "host_tool_versions": "Hyprland 0.57.2 built from branch v0.57.2 at commit 11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947 clean (VERSION: bump to 0.57.2).\nHyprland 0.57.2 built from branch v0.57.2 at commit 11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947 clean (VERSION: bump to 0.57.2).\nDate: Mon Nov 9 11:05:46 2026",
+  "clean_arch_container": {
+    "image": "docker.io/library/archlinux:latest",
+    "packages_installed": "rust 1:1.101.0-1; gtk4 1:4.24.2-1; gtk4-layer-shell 1.3.0-1; pango 1:1.59.0-1; cairo 1.18.6-1; gdk-pixbuf2 2.44.8-1; libpulse 17.0+r134+g77d25a1e6-2; fontconfig 2:2.18.4-1; gcc 16.2.1+r23+gd564253eb6c8-1",
+    "result": "59 tests passed, 0 failed; cargo build --release finished with zero warnings; podman exit 0",
+    "note": "Source build only; no PKGBUILD/installer exists in repo (installation/rollback not testable)."
+  },
+  "host_test_summary": "59 passed, 0 failed",
+  "host_clippy": "non-zero style warnings (about 60 primary diagnostics across workspace targets; not denied)"
+}

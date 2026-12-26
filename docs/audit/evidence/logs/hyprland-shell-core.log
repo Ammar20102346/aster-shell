@@ -1,0 +1,44 @@
+2026-12-26T08:34:52.720933Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_core/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf
+2026-12-26T08:34:52.727038Z  INFO shell.ui: compositor adapter ready compositor=Hyprland version=0.57.2 topology=FullscreenOverlay layer_blur=AlphaCutoff config_language=lua
+2026-12-26T08:34:52.727350Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1
+2026-12-26T08:34:52.727526Z  INFO compositor.hyprland: compositor event stream connected reconnected=false
+2026-12-26T08:34:52.738116Z  INFO shell.ui: aster-shell ready revision=1
+2026-12-26T08:34:52.738159Z  INFO controller: compositor health changed state=Available
+2026-12-26T08:34:52.738233Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some("WAYLAND-1") topology=FullscreenOverlay
+2026-12-26T08:34:55.996373Z  INFO controller: launched application id=aster-alpha.desktop name=Aster Alpha
+2026-12-26T08:34:58.986063Z  WARN controller: failed to launch application id=aster-broken.desktop error=cannot launch `/nonexistent/aster-audit-missing-binary`: No such file or directory (os error 2)
+2026-12-26T08:35:00.563134Z  INFO controller: configuration reloaded revision=2 warnings=0
+2026-12-26T08:35:01.427240Z  INFO controller: configuration reloaded revision=3 warnings=0
+2026-12-26T08:35:09.435121Z  INFO controller: configuration reloaded revision=4 warnings=0
+2026-12-26T08:35:10.689030Z  WARN controller: configuration is invalid; continuing with last-known-good settings diagnostics=[Diagnostic { severity: Error, code: "json_syntax", path: None, message: "invalid JSON: key must be a string at line 1 column 29", file: None }]
+2026-12-26T08:35:10.873045Z  INFO controller: configuration reloaded revision=5 warnings=0
+2026-12-26T08:35:11.054989Z  WARN controller: configuration is invalid; continuing with last-known-good settings diagnostics=[Diagnostic { severity: Error, code: "out_of_range", path: Some("/osd/hideDelay"), message: "`osd.hideDelay` must be >= 0 (got -1)", file: None }, Diagnostic { severity: Error, code: "out_of_range", path: Some("/launcher/maxShown"), message: "`launcher.maxShown` must be between 1 and 50 (got 0)", file: None }]
+2026-12-26T08:35:11.422492Z  INFO controller: configuration reloaded revision=6 warnings=1
+2026-12-26T08:35:12.508827Z  INFO controller: configuration reloaded revision=7 warnings=1
+2026-12-26T08:35:12.690768Z  INFO controller: configuration reloaded revision=8 warnings=0
+2026-12-26T08:35:12.691666Z  INFO shell.ui: destroyed layer surfaces for removed output output=WAYLAND-1
+2026-12-26T08:35:13.967988Z  INFO controller: configuration reloaded revision=9 warnings=0
+2026-12-26T08:35:13.968068Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some("WAYLAND-1") topology=FullscreenOverlay
+2026-12-26T08:35:14.150586Z  INFO controller: configuration reloaded revision=10 warnings=0
+2026-12-26T08:35:15.149989Z  INFO controller: configuration reloaded revision=11 warnings=1
+2026-12-26T08:35:15.773626Z  INFO controller: configuration reloaded revision=12 warnings=0
+2026-12-26T08:35:16.320271Z  INFO controller: configuration reloaded revision=13 warnings=0
+2026-12-26T08:35:16.320955Z  INFO shell.ui: destroyed layer surfaces for removed output output=WAYLAND-1
+2026-12-26T08:35:16.503027Z  INFO controller: configuration reloaded revision=14 warnings=0
+2026-12-26T08:35:16.503115Z  INFO shell.ui: bound output to layer surfaces output=WAYLAND-1 width=1233 height=1416 scale=1 connector=Some("WAYLAND-1") topology=FullscreenOverlay
+2026-12-26T08:35:16.555263Z  INFO shell.ui: bound output to layer surfaces output=HEADLESS-1 width=1920 height=1080 scale=1 connector=Some("HEADLESS-1") topology=FullscreenOverlay
+2026-12-26T08:35:16.759527Z  INFO controller: configuration reloaded revision=15 warnings=0
+2026-12-26T08:35:17.800818Z  INFO shell.ui: destroyed layer surfaces for removed output output=HEADLESS-1
+2026-12-26T08:35:17.842896Z  INFO notify::inotify: unable to remove watch descriptor from inotify: Os { code: 22, kind: InvalidInput, message: "Invalid argument" }
+2026-12-26T08:35:17.861912Z  INFO shell.ui: bound output to layer surfaces output=HEADLESS-2 width=1920 height=1080 scale=1 connector=Some("HEADLESS-2") topology=FullscreenOverlay
+2026-12-26T08:35:18.065597Z  INFO controller: configuration reloaded revision=16 warnings=0
+2026-12-26T08:35:19.111246Z  INFO shell.ui: destroyed layer surfaces for removed output output=HEADLESS-2
+2026-12-26T08:35:19.151984Z  INFO notify::inotify: unable to remove watch descriptor from inotify: Os { code: 22, kind: InvalidInput, message: "Invalid argument" }
+2026-12-26T08:35:19.171102Z  INFO shell.ui: bound output to layer surfaces output=HEADLESS-3 width=1920 height=1080 scale=1 connector=Some("HEADLESS-3") topology=FullscreenOverlay
+2026-12-26T08:35:19.373315Z  INFO controller: configuration reloaded revision=17 warnings=0
+2026-12-26T08:35:20.433791Z  INFO shell.ui: destroyed layer surfaces for removed output output=HEADLESS-3
+2026-12-26T08:35:20.475751Z  INFO notify::inotify: unable to remove watch descriptor from inotify: Os { code: 22, kind: InvalidInput, message: "Invalid argument" }
+2026-12-26T08:35:20.496465Z  INFO shell.ui: bound output to layer surfaces output=HEADLESS-4 width=1920 height=1080 scale=1 connector=Some("HEADLESS-4") topology=FullscreenOverlay
+2026-12-26T08:35:20.573428Z  INFO shell.ui: destroyed layer surfaces for removed output output=HEADLESS-4
+2026-12-26T08:35:20.613451Z  INFO ipc: IPC server stopped socket=/tmp/csa/run/aster/shell.sock
+2026-12-26T08:35:20.614779Z  INFO shell.ui: aster-shell stopped

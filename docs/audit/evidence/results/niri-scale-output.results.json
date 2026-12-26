@@ -1,0 +1,154 @@
+{
+  "suite": "niri-scale-output",
+  "started_at": "2026-12-26T08:40:48Z",
+  "initial": {
+    "output": {
+      "description": "Smithay Winit",
+      "focused": true,
+      "id": "winit",
+      "name": "winit",
+      "rect": {
+        "height": 1416,
+        "width": 1233,
+        "x": 0,
+        "y": 0
+      },
+      "refresh_mhz": 60000,
+      "scale": 1.0,
+      "transform": "flipped180"
+    },
+    "layers": [
+      "aster-bar"
+    ]
+  },
+  "scale_1_5": {
+    "cmd_rc": 0,
+    "cmd_out": "",
+    "niri_output": {
+      "winit": {
+        "name": "winit",
+        "make": "Smithay",
+        "model": "Winit",
+        "serial": null,
+        "physical_size": null,
+        "modes": [
+          {
+            "width": 1233,
+            "height": 1416,
+            "refresh_rate": 60000,
+            "is_preferred": true
+          }
+        ],
+        "current_mode": 0,
+        "is_custom_mode": true,
+        "vrr_supported": false,
+        "vrr_enabled": false,
+        "logical": {
+          "x": 0,
+          "y": 0,
+          "width": 822,
+          "height": 944,
+          "scale": 1.5,
+          "transform": "Flipped180"
+        }
+      }
+    },
+    "shell_output": null,
+    "layers": [
+      "aster-bar"
+    ],
+    "workspaces": null
+  },
+  "output_off": {
+    "cmd_rc": 0,
+    "cmd_out": "",
+    "shell_alive": true,
+    "outputs": [
+      {
+        "description": "Smithay Winit",
+        "focused": true,
+        "id": "winit",
+        "name": "winit",
+        "rect": {
+          "height": 1416,
+          "width": 1233,
+          "x": 0,
+          "y": 0
+        },
+        "refresh_mhz": 60000,
+        "scale": 1.0,
+        "transform": "flipped180"
+      }
+    ],
+    "health": {
+      "last_success_ms": 1798274449265,
+      "since_ms": 1798274449265,
+      "state": "available"
+    },
+    "layers": [
+      "aster-bar"
+    ]
+  },
+  "output_on": {
+    "cmd_rc": 0,
+    "cmd_out": "",
+    "recovered": true,
+    "outputs": [
+      {
+        "description": "Smithay Winit",
+        "focused": true,
+        "id": "winit",
+        "name": "winit",
+        "rect": {
+          "height": 1416,
+          "width": 1233,
+          "x": 0,
+          "y": 0
+        },
+        "refresh_mhz": 60000,
+        "scale": 1.0,
+        "transform": "flipped180"
+      }
+    ],
+    "health": {
+      "last_success_ms": 1798274449265,
+      "since_ms": 1798274449265,
+      "state": "available"
+    },
+    "layers": [
+      "aster-bar"
+    ]
+  },
+  "scale_restore": {
+    "cmd_rc": 0,
+    "shell_output": {
+      "description": "Smithay Winit",
+      "focused": true,
+      "id": "winit",
+      "name": "winit",
+      "rect": {
+        "height": 1416,
+        "width": 1233,
+        "x": 0,
+        "y": 0
+      },
+      "refresh_mhz": 60000,
+      "scale": 1.0,
+      "transform": "flipped180"
+    },
+    "layers": [
+      "aster-bar"
+    ]
+  },
+  "log_problems": [],
+  "log_tail": [
+    "2026-12-26T08:40:49.032358Z  INFO shell.ui: registered bundled Google Sans Flex font=/tmp/opencode/audit/h_niri_scale/base/cache/aster/fonts/GoogleSansFlex-3997148.ttf",
+    "2026-12-26T08:40:49.251252Z  INFO shell.ui: compositor adapter ready compositor=Niri version=26.04 topology=SizedRegions layer_blur=WholeSurface config_language=kdl",
+    "2026-12-26T08:40:49.251648Z  INFO ipc: IPC server listening socket=/tmp/csa/run/aster/shell.sock protocol=1",
+    "2026-12-26T08:40:49.264384Z  INFO shell.ui: aster-shell ready revision=1",
+    "2026-12-26T08:40:49.265557Z  INFO compositor.niri: niri event stream connected reconnected=false",
+    "2026-12-26T08:40:49.265577Z  INFO controller: compositor health changed state=Available",
+    "2026-12-26T08:40:49.265655Z  INFO shell.ui: bound output to layer surfaces output=winit width=1233 height=1416 scale=1 connector=Some(\"winit\") topology=SizedRegions"
+  ],
+  "finished_at": "2026-12-26T08:40:58Z"
+}

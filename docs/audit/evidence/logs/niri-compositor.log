@@ -1,0 +1,9 @@
+[2m2026-12-26T08:40:06.160316Z[0m [32m INFO[0m [2mniri[0m[2m:[0m starting version 26.04 (v26.04-modified)
+[2m2026-12-26T08:40:06.160469Z[0m [34mDEBUG[0m [2mniri_config[0m[2m:[0m loaded config from "/tmp/opencode/audit/h_niri/base/niri-config.kdl"
+[2m2026-12-26T08:40:06.288107Z[0m [34mDEBUG[0m [2mniri::backend::winit[0m[2m:[0m bound legacy EGL to wl_display
+[2m2026-12-26T08:40:06.558277Z[0m [34mDEBUG[0m [2mniri::niri[0m[2m:[0m putting output winit at x=0 y=0
+[2m2026-12-26T08:40:06.558311Z[0m [32m INFO[0m [2mniri[0m[2m:[0m listening on Wayland socket: wayland-1
+[2m2026-12-26T08:40:06.558313Z[0m [32m INFO[0m [2mniri[0m[2m:[0m IPC listening on: /tmp/csa/run/niri.wayland-1.959938.sock
+[2m2026-12-26T08:40:06.558485Z[0m [33m WARN[0m [2mniri::utils::xwayland::satellite[0m[2m:[0m error spawning xwayland-satellite at "xwayland-satellite", disabling integration: No such file or directory (os error 2)
+[2m2026-12-26T08:40:18.848593Z[0m [32m INFO[0m [2mniri::utils::signals::platform[0m[2m:[0m quitting due to receiving signal SIGTERM
+[2m2026-12-26T08:40:18.850971Z[0m [34mDEBUG[0m [2mniri::utils::watcher[0m[2m:[0m exiting watcher thread for Explicit("/tmp/opencode/audit/h_niri/base/niri-config.kdl")
