@@ -1,0 +1,28 @@
+Aster Shell
+Copyright (C) 2026 Aster Shell contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, version 3 of the License only.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+Attribution
+-----------
+Aster Shell is an independent Rust/GTK4 project. Its feature scope and
+interaction design were informed by a read-only parity audit of the
+GPL-3.0-only Caelestia project (caelestia-dots/shell v2.6.0,
+caelestia-dots/cli v1.1.4, audit dated 2026-12-26). No upstream logo,
+QML/Quickshell runtime, or Caelestia branding is included.
+
+Bundled assets:
+- Google Sans Flex font — SIL Open Font License 1.1; see
+  assets/fonts/GoogleSansFlex-LICENSE.txt.
+
+Third-party Rust crates retain their own licenses as recorded in Cargo.lock.

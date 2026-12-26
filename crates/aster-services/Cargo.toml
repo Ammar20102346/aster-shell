@@ -1,0 +1,23 @@
+[package]
+name = "aster-services"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+test-double = []
+
+[dependencies]
+aster-core.workspace = true
+aster-config.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+regex.workspace = true
+libc.workspace = true
+tracing.workspace = true
+libpulse-binding.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

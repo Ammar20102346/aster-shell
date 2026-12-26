@@ -1,0 +1,45 @@
+[package]
+name = "aster-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aster-shell"
+path = "src/main.rs"
+
+[features]
+test-double = ["aster-compositor/test-double", "aster-services/test-double"]
+
+[dependencies]
+aster-core.workspace = true
+aster-config.workspace = true
+aster-compositor.workspace = true
+aster-services.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+async-trait.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+clap.workspace = true
+libc.workspace = true
+regex.workspace = true
+chrono.workspace = true
+
+gtk4.workspace = true
+gdk4.workspace = true
+glib.workspace = true
+gio.workspace = true
+pango.workspace = true
+pangocairo.workspace = true
+cairo-rs.workspace = true
+gdk-pixbuf.workspace = true
+gtk4-layer-shell.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+aster-compositor = { workspace = true, features = ["test-double"] }
+aster-services = { workspace = true, features = ["test-double"] }

@@ -1,0 +1,21 @@
+[package]
+name = "aster-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aster"
+path = "src/main.rs"
+
+[dependencies]
+aster-core.workspace = true
+aster-config.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+clap.workspace = true
+libc.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
