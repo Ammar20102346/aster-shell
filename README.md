@@ -1,8 +1,23 @@
 # Aster Shell
 
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue)](LICENSE)
+[![Rust](https://img.shields.io/badge/Rust-1.85%2B-orange?logo=rust&logoColor=white)](https://www.rust-lang.org)
+[![GTK4](https://img.shields.io/badge/GTK-4.24%2B-4A8CF7?logo=gtk&logoColor=white)](https://gtk.org)
+[![Wayland](https://img.shields.io/badge/Wayland-Hyprland-58D3F7)](https://hyprland.org)
+[![Status](https://img.shields.io/badge/status-vertical%20slice-yellow)]()
+
 Aster is a Rust + GTK4 Wayland desktop shell for Hyprland: a vertical multi-monitor bar, live workspaces and focused-window info, a desktop-entry launcher, PipeWire volume control with an OSD, IPC/CLI, live configuration and Material 3-inspired styling.
 
 > **Status:** this repository is a **vertical slice** (foundation + five end-to-end features), not yet a full desktop shell. Lock screen/authentication, notifications, dashboard/media, tray, network, Bluetooth, settings, installer/updater/rollback and other shell features are not implemented. It intentionally contains no placeholder pages for features outside this slice.
+
+## Screenshots
+
+| Launcher search | Bar with focused window | Volume OSD |
+| --- | --- | --- |
+| <img src="evidence/launcher_typed.png" width="280" alt="Launcher searching for apps"> | <img src="evidence/bar_focused_window.png" width="280" alt="Vertical bar showing the focused window"> | <img src="evidence/osd_volume.png" width="280" alt="Volume OSD on the right edge"> |
+| <img src="evidence/launcher_open.png" width="280" alt="Launcher open over the desktop"> | <img src="evidence/bar_idle.png" width="280" alt="Vertical bar idle"> | |
+
+All screenshots are captured from the real shell running in a Hyprland session; see [`evidence/`](evidence/) for the rest.
 
 ## Features
 
@@ -120,3 +135,9 @@ The test suite covers the core domain/config, compositor adapters, services, UI 
 ## License and credits
 
 Aster Shell is licensed under **GPL-3.0-only** (see `LICENSE`). It is an independent Rust/GTK4 implementation whose design was informed by the GPL-3.0-only Caelestia project; no upstream logos, QML/Quickshell runtime or branding are used. See `NOTICE` for attribution. The bundled Google Sans Flex font is licensed under the SIL Open Font License 1.1 (`assets/fonts/GoogleSansFlex-LICENSE.txt`).
+
+## Related projects
+
+- **[clipvault](https://github.com/Ammar20102346/clipvault)** — Wayland clipboard history manager in Rust with a StatusNotifierItem tray and standalone Quickshell UI.
+- **[GRUB Carousel](https://github.com/Ammar20102346/grub-carousel)** — turns HTML pages and images into a graphical GRUB UEFI boot menu.
+- **[n](https://github.com/Ammar20102346/n-notes)** — terminal notes and tasks with SQLite FTS5 search, wiki links and static HTML export.
